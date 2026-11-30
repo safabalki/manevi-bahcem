@@ -161,4 +161,15 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   **manevibahcem.safabalki.com.tr** (alt alan açıldı, AutoSSL başlatıldı). İleride **manevibahcem.com** alınıp dini
   alışkanlık takibi yapılan bir web/mobil uygulamaya ("manevi bahçe büyütme") dönüşecek. GitHub secret eklemeye
   izin verilmediği için kimlik doğrulama OIDC ile yapıldı.
+- **2026-11-30 haftalık analiz** (rapor/2026-11-29.md): YouTube 196 → **260 abone** (+64), kanal 27.928 → **41.951**
+  izlenme (+14 bin, önceki haftanın 2 katı), 92 video, 4.624 beğeni, 36 yorum. Instagram 27 → **53 takipçi**, 51 gönderi,
+  3.406 beğeni; Facebook **657 takipçi** (son 50 Reels 6.923 beğeni). Yeni 20 pasaj güçlü başladı: Alak 1-5 1.088
+  (6 gün), A'lâ 1-5 984, Haşr 22/23/24, Neml 62 806, Şems 1-10 959 (3 gün), Hadîd 1-3 913 (2 gün). Tema: iman/zikir
+  en iyi; tevekkül, aile en zayıf. Dilim: öğle yine en iyi (ort. 576, günlük 145). Anormal düşük: **İsra 82 (12 / 3 gün)**,
+  Fil 11, Hud 114 16, Felak 46, Tevbe 129 45 → kullanıcıdan Studio'da kısıtlama kontrolü istendi. Instagram'da Ra'd 11
+  ve Kasas 77 işlenemedi (zaman aşımı), diğer platformlarda hata yok; geçmiş paylaşımı çalışıyor (IG 29 → 50 Reels).
+  Karar: kuyruk bilinen pasajlar önde olacak şekilde düzenlendi (Kehf 1-2, Tevbe 128, İbrahim 24-25…; Rûm 21, Mü'min
+  44 sonda). Kuyrukta 17 ayet (~6-7 gün) → yeni seri adayları önerildi (onay bekliyor). Aynı gün PWA, mobil kart
+  düzeni ve kitle bölümü main'e alındı; kitle verisi için kullanıcının YouTube Analytics API'yi açıp
+  `yt-analytics.readonly` dahil yeni refresh token girmesi bekleniyor (`kitle.py`).
 - [ ] Sonra: Günün Hadisi serisi

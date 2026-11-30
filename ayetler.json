@@ -950,16 +950,6 @@
     "arkaplan": 7127
   },
   {
-    "id": "ibrahim-24-25",
-    "sure": 14,
-    "bas": 24,
-    "son": 25,
-    "baslik": "Güzel söz, kökü sabit güzel bir ağaç gibidir",
-    "kanca": "Sözün bereketi",
-    "tema": "ahlak",
-    "arkaplan": 88560
-  },
-  {
     "id": "kehf-1-2",
     "sure": 18,
     "bas": 1,
@@ -968,36 +958,6 @@
     "kanca": "Cuma günü okunan sure",
     "tema": "iman",
     "arkaplan": 382583
-  },
-  {
-    "id": "aliimran-26",
-    "sure": 3,
-    "bas": 26,
-    "son": 26,
-    "baslik": "Ey mülkün sahibi Allah'ım!",
-    "kanca": "Her şey O'nun elinde",
-    "tema": "iman",
-    "arkaplan": 52170
-  },
-  {
-    "id": "aliimran-200",
-    "sure": 3,
-    "bas": 200,
-    "son": 200,
-    "baslik": "Sabredin, sebat gösterin",
-    "kanca": "Âl-i İmrân'ın son ayeti",
-    "tema": "sabır",
-    "arkaplan": 26085
-  },
-  {
-    "id": "zariyat-56",
-    "sure": 51,
-    "bas": 56,
-    "son": 56,
-    "baslik": "Ancak bana kulluk etsinler diye yarattım",
-    "kanca": "Neden yaratıldık?",
-    "tema": "tefekkür",
-    "arkaplan": 227318
   },
   {
     "id": "tevbe-128",
@@ -1010,14 +970,24 @@
     "arkaplan": 382582
   },
   {
-    "id": "kehf-10",
-    "sure": 18,
-    "bas": 10,
-    "son": 10,
-    "baslik": "Rabbimiz! Bize katından bir rahmet ver",
-    "kanca": "Ashâb-ı Kehf'in duası",
-    "tema": "dua",
-    "arkaplan": 148593
+    "id": "ibrahim-24-25",
+    "sure": 14,
+    "bas": 24,
+    "son": 25,
+    "baslik": "Güzel söz, kökü sabit güzel bir ağaç gibidir",
+    "kanca": "Sözün bereketi",
+    "tema": "ahlak",
+    "arkaplan": 88560
+  },
+  {
+    "id": "aliimran-26",
+    "sure": 3,
+    "bas": 26,
+    "son": 26,
+    "baslik": "Ey mülkün sahibi Allah'ım!",
+    "kanca": "Her şey O'nun elinde",
+    "tema": "iman",
+    "arkaplan": 52170
   },
   {
     "id": "enam-162-163",
@@ -1030,6 +1000,36 @@
     "arkaplan": 111177
   },
   {
+    "id": "kehf-10",
+    "sure": 18,
+    "bas": 10,
+    "son": 10,
+    "baslik": "Rabbimiz! Bize katından bir rahmet ver",
+    "kanca": "Ashâb-ı Kehf'in duası",
+    "tema": "dua",
+    "arkaplan": 148593
+  },
+  {
+    "id": "zariyat-56",
+    "sure": 51,
+    "bas": 56,
+    "son": 56,
+    "baslik": "Ancak bana kulluk etsinler diye yarattım",
+    "kanca": "Neden yaratıldık?",
+    "tema": "tefekkür",
+    "arkaplan": 227318
+  },
+  {
+    "id": "aliimran-200",
+    "sure": 3,
+    "bas": 200,
+    "son": 200,
+    "baslik": "Sabredin, sebat gösterin",
+    "kanca": "Âl-i İmrân'ın son ayeti",
+    "tema": "sabır",
+    "arkaplan": 26085
+  },
+  {
     "id": "fussilet-34",
     "sure": 41,
     "bas": 34,
@@ -1040,16 +1040,6 @@
     "arkaplan": 88560
   },
   {
-    "id": "kehf-46",
-    "sure": 18,
-    "bas": 46,
-    "son": 46,
-    "baslik": "Kalıcı olan salih amellerdir",
-    "kanca": "Mal, evlat ve geriye kalan",
-    "tema": "ahiret",
-    "arkaplan": 137879
-  },
-  {
     "id": "tin-4-6",
     "sure": 95,
     "bas": 4,
@@ -1058,6 +1048,16 @@
     "kanca": "Kendine değer ver",
     "tema": "tefekkür",
     "arkaplan": 321986
+  },
+  {
+    "id": "kehf-46",
+    "sure": 18,
+    "bas": 46,
+    "son": 46,
+    "baslik": "Kalıcı olan salih amellerdir",
+    "kanca": "Mal, evlat ve geriye kalan",
+    "tema": "ahiret",
+    "arkaplan": 137879
   },
   {
     "id": "fecr-27-30",
