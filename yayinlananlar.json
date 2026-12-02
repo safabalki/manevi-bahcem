@@ -36,6 +36,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7700308293894277172",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18104631098068363",
+      "link": "https://www.instagram.com/reel/Dgc9tzxsPqZ/",
+      "gecmis": true,
+      "tarih": "2026-12-02"
+    },
+    "facebook": {
+      "id": "1159473510345005",
+      "link": "https://www.facebook.com/reel/1159473510345005",
+      "gecmis": true,
+      "tarih": "2026-12-02"
     }
   },
   {
@@ -274,6 +286,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702005291714447381",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 1
+    },
+    "facebook": {
+      "id": "4476344702631746",
+      "link": "https://www.facebook.com/reel/4476344702631746",
+      "gecmis": true,
+      "tarih": "2026-12-02"
     }
   },
   {
