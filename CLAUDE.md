@@ -188,4 +188,7 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   listesi, `instagram_gecmis.py`) → sırada Fatiha, Felak. Facebook/Instagram izlenme sayısı API'den alınamıyor
   (read_insights / instagram_manage_insights izni yok) → beğeni kullanılıyor. Tîn tamamı 58,8 sn (sınır üstü); Duhâ
   tamamı 54 sn (sınır altı, onay bekliyor). Erken giden zayıf tam surelerin yeniden paylaşımı önerildi → **kullanıcı istemedi** (aynı video sayfada iki kez görünmesin; aynı videoyu bir platformda tekrar paylaşma).
+- **2026-12-05:** Kullanıcı **Duhâ tamamını** (93:1-11, 54,3 sn, 58 sn sınırının altında) onayladı → kuyruğun en önüne
+  eklendi. "Farklı görünüm" denemesi: `templates/ayet2.html` (çerçeveli mushaf havası, `stil: "cerceve"`), örnek
+  İhlas videosu kullanıcı onayı bekliyor; beğenilirse erken zayıf kalan tam sureler yeni görünümle FB/IG'ye gidecek.
 - [ ] Sonra: Günün Hadisi serisi
