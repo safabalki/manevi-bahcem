@@ -172,4 +172,11 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   44 sonda). Kuyrukta 17 ayet (~6-7 gün) → yeni seri adayları önerildi (onay bekliyor). Aynı gün PWA, mobil kart
   düzeni ve kitle bölümü main'e alındı; kitle verisi için kullanıcının YouTube Analytics API'yi açıp
   `yt-analytics.readonly` dahil yeni refresh token girmesi bekleniyor (`kitle.py`).
+- **2026-12-05:** Kullanıcı bilinen sure başları/sonlarından **18 yeni pasajı onayladı** (Bakara 1-4, Tekvîr 1-14, Kalem 1-4,
+  Cuma 9-10, Kehf 110, Beyyine 7-8, Furkan 1-2, İnşikâk 1-6, Mü'minûn 116-118, Cuma 1-2, İnfitâr 1-5, Kıyâmet 1-4,
+  Müzzemmil 1-5, Müddessir 1-7, Leyl 1-7, Târık 1-4, İnsan 1-3, Lokman 34; Alafasy 21-44 sn). Elenenler: Zilzal 1-6
+  (tr.yazir'de 4. ve 5. ayet meali aynı metin), Vâkıa 1-6 (meal cümlesi yarım), Bakara 1-5 / Kehf 109-110 / Duhâ tamamı
+  (uzun). Onay geldiğinde kuyrukta 4 ayet kalmıştı → 18 yeni önde, eski 4 (Hicr 97-99, Teğâbün 11, Rûm 21, Mü'min 44)
+  sonda. `MEAL_NOTU` artık parantezsiz "Resulüm" hitabını da yakalıyor (Mü'minûn 118). Bu seri bitince
+  Esmâü'l-Hüsnâ / Peygamberlerin duaları serisine geçilecek (kullanıcı kararı).
 - [ ] Sonra: Günün Hadisi serisi

@@ -1080,6 +1080,186 @@
     "arkaplan": 23881
   },
   {
+    "id": "bakara-1-4",
+    "sure": 2,
+    "bas": 1,
+    "son": 4,
+    "baslik": "Bakara'nın başı: Bunda şüphe yok",
+    "kanca": "Kur'an'ın ilk sayfası",
+    "tema": "iman",
+    "arkaplan": 111177
+  },
+  {
+    "id": "tekvir-1-14",
+    "sure": 81,
+    "bas": 1,
+    "son": 14,
+    "baslik": "Güneş katlanıp dürüldüğünde",
+    "kanca": "Tekvîr Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 23881
+  },
+  {
+    "id": "kalem-1-4",
+    "sure": 68,
+    "bas": 1,
+    "son": 4,
+    "baslik": "Sen elbette yüce bir ahlak üzeresin",
+    "kanca": "Kalem Suresi'nin başı",
+    "tema": "ahlak",
+    "arkaplan": 38344
+  },
+  {
+    "id": "cuma-9-10",
+    "sure": 62,
+    "bas": 9,
+    "son": 10,
+    "baslik": "Cuma namazına çağrıldığınızda Allah'ı anmaya koşun",
+    "kanca": "Cuma günü için",
+    "tema": "ibadet",
+    "arkaplan": 40704
+  },
+  {
+    "id": "kehf-110",
+    "sure": 18,
+    "bas": 110,
+    "son": 110,
+    "baslik": "Rabbine yaptığı ibadete kimseyi ortak etmesin",
+    "kanca": "Kehf Suresi'nin son ayeti",
+    "tema": "iman",
+    "arkaplan": 203449
+  },
+  {
+    "id": "beyyine-7-8",
+    "sure": 98,
+    "bas": 7,
+    "son": 8,
+    "baslik": "Allah onlardan razı, onlar da O'ndan razı",
+    "kanca": "Beyyine Suresi'nin sonu",
+    "tema": "iman",
+    "arkaplan": 382583
+  },
+  {
+    "id": "furkan-1-2",
+    "sure": 25,
+    "bas": 1,
+    "son": 2,
+    "baslik": "Hakkı batıldan ayıran Kur'an'ı indiren ne yücedir",
+    "kanca": "Furkan Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 25780
+  },
+  {
+    "id": "insikak-1-6",
+    "sure": 84,
+    "bas": 1,
+    "son": 6,
+    "baslik": "Ey insan! Sonunda Rabbine varacaksın",
+    "kanca": "İnşikâk Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 137879
+  },
+  {
+    "id": "muminun-116-118",
+    "sure": 23,
+    "bas": 116,
+    "son": 118,
+    "baslik": "Rabbim, bağışla ve merhamet et!",
+    "kanca": "Mü'minûn Suresi'nin son duası",
+    "tema": "dua",
+    "arkaplan": 73976
+  },
+  {
+    "id": "cuma-1-2",
+    "sure": 62,
+    "bas": 1,
+    "son": 2,
+    "baslik": "Göklerde ve yerde olanların hepsi Allah'ı tesbih eder",
+    "kanca": "Cuma Suresi'nin başı",
+    "tema": "zikir",
+    "arkaplan": 28417
+  },
+  {
+    "id": "infitar-1-5",
+    "sure": 82,
+    "bas": 1,
+    "son": 5,
+    "baslik": "Gök çatladığı vakit",
+    "kanca": "İnfitâr Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 240320
+  },
+  {
+    "id": "kiyamet-1-4",
+    "sure": 75,
+    "bas": 1,
+    "son": 4,
+    "baslik": "Parmak uçlarını bile eski haline getirmeye gücümüz yeter",
+    "kanca": "Kıyâmet Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 242945
+  },
+  {
+    "id": "muzzemmil-1-5",
+    "sure": 73,
+    "bas": 1,
+    "son": 5,
+    "baslik": "Ağır ağır Kur'an oku",
+    "kanca": "Gece kalkanlar için",
+    "tema": "ibadet",
+    "arkaplan": 273961
+  },
+  {
+    "id": "muddessir-1-7",
+    "sure": 74,
+    "bas": 1,
+    "son": 7,
+    "baslik": "Kalk, sadece Rabbini yücelt",
+    "kanca": "Müddessir Suresi'nin başı",
+    "tema": "ibadet",
+    "arkaplan": 34260
+  },
+  {
+    "id": "leyl-1-7",
+    "sure": 92,
+    "bas": 1,
+    "son": 7,
+    "baslik": "Biz onu en kolay yola muvaffak kılacağız",
+    "kanca": "Leyl Suresi'nin başı",
+    "tema": "umut",
+    "arkaplan": 1917
+  },
+  {
+    "id": "tarik-1-4",
+    "sure": 86,
+    "bas": 1,
+    "son": 4,
+    "baslik": "Karanlığı delen yıldız",
+    "kanca": "Târık Suresi'nin başı",
+    "tema": "tefekkür",
+    "arkaplan": 136185
+  },
+  {
+    "id": "insan-1-3",
+    "sure": 76,
+    "bas": 1,
+    "son": 3,
+    "baslik": "İster şükredici olsun, ister nankör",
+    "kanca": "İnsan Suresi'nin başı",
+    "tema": "tefekkür",
+    "arkaplan": 148495
+  },
+  {
+    "id": "lokman-34",
+    "sure": 31,
+    "bas": 34,
+    "son": 34,
+    "baslik": "Hiçbir kimse yarın ne kazanacağını bilmez",
+    "kanca": "Lokman Suresi'nin son ayeti",
+    "tema": "tefekkür",
+    "arkaplan": 52170
+  },
+  {
     "id": "hicr-97-99",
     "sure": 15,
     "bas": 97,
