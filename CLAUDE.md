@@ -56,6 +56,7 @@ seçme ayetlerden dikey Shorts üretip yükleyen sistem. Kullanıcının hedefi:
 | `ayetler.json` | Seçme ayetler: `id, sure, bas, son, baslik, kanca, tema, arkaplan(klip id)` |
 | `arkaplanlar.json` | Onaylı Pixabay klipleri: `id, url, sayfa, etiketler, temalar` |
 | `templates/` | HTML şablonları; Edge/Chrome headless ile PNG'ye çevrilir (Arapça harekeler için tarayıcı şart) |
+| `uygulama/` | **manevibahcem.com** web + PWA uygulaması (manevi bahçe): ayrıntı `uygulama/README.md`. Hadisler HadeethEnc'den `uygulama/araclar/hadis_cek.py` ile birebir |
 | `site/` | safabalki.github.io'daki ana sayfa + gizlilik politikası (OAuth için gerekli; ayrı public depoda yayında) |
 
 Teknik notlar: ffmpeg `imageio-ffmpeg` paketinden gelir (sisteme kurulu değil). Tarayıcı yolu `TARAYICI` ortam
@@ -191,4 +192,6 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
 - **2026-12-05:** Kullanıcı **Duhâ tamamını** (93:1-11, 54,3 sn, 58 sn sınırının altında) onayladı → kuyruğun en önüne
   eklendi. "Farklı görünüm" denemesi: `templates/ayet2.html` (çerçeveli mushaf havası, `stil: "cerceve"`), örnek
   İhlas videosu kullanıcı onayı bekliyor; beğenilirse erken zayıf kalan tam sureler yeni görünümle FB/IG'ye gidecek.
+- **2026-12-05:** manevibahcem.com uygulaması başladı (kullanıcı tasarımı onayladı): `kursitenicom` hesabı, PHP 8.3 + MySQL,
+  e-posta ve Google girişi (sivascicekcilik.net'teki OfoSoft OAuth istemcisi), Web Push bildirimleri. Bkz. `uygulama/README.md`.
 - [ ] Sonra: Günün Hadisi serisi
