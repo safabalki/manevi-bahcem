@@ -36,6 +36,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7700308293894277172",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18104631098068363",
+      "link": "https://www.instagram.com/reel/Dgc9tzxsPqZ/",
+      "gecmis": true,
+      "tarih": "2026-12-02"
+    },
+    "facebook": {
+      "id": "1159473510345005",
+      "link": "https://www.facebook.com/reel/1159473510345005",
+      "gecmis": true,
+      "tarih": "2026-12-02"
     }
   },
   {
@@ -172,6 +184,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7701228961732397076",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 1
+    },
+    "facebook": {
+      "id": "1130409033211483",
+      "link": "https://www.facebook.com/reel/1130409033211483",
+      "gecmis": true,
+      "tarih": "2026-12-04"
     }
   },
   {
@@ -274,6 +297,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702005291714447381",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
+    },
+    "facebook": {
+      "id": "4476344702631746",
+      "link": "https://www.facebook.com/reel/4476344702631746",
+      "gecmis": true,
+      "tarih": "2026-12-02"
     }
   },
   {
@@ -441,6 +475,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703830790580652052",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18096301094305387",
+      "link": "https://www.instagram.com/reel/DgavTqvOWu8/",
+      "gecmis": true,
+      "tarih": "2026-12-01"
+    },
+    "facebook": {
+      "id": "1825688031829394",
+      "link": "https://www.facebook.com/reel/1825688031829394",
+      "gecmis": true,
+      "tarih": "2026-12-01"
     }
   },
   {
@@ -887,7 +933,10 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "id": "18121749515077105",
+      "link": "https://www.instagram.com/reel/DgavKotuEgN/",
+      "gecmis": true,
+      "tarih": "2026-12-01"
     },
     "facebook": {
       "id": "1670617237771718",
@@ -1293,7 +1342,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1581403040418516",
@@ -1506,6 +1557,253 @@
     "facebook": {
       "id": "1589775959857867",
       "link": "https://www.facebook.com/reel/1589775959857867"
+    }
+  },
+  {
+    "id": "kehf-1-2",
+    "video": "7Jxq9-hCH60",
+    "baslik": "Kehf Suresi'nin başı | Kehf 1-2",
+    "gizlilik": "public",
+    "tarih": "2026-11-30T11:42:52+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7713928309293484052",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18144105634723126",
+      "link": "https://www.instagram.com/reel/DgXU0ZPz5Z7/"
+    },
+    "facebook": {
+      "id": "1645733606416526",
+      "link": "https://www.facebook.com/reel/1645733606416526"
+    }
+  },
+  {
+    "id": "tevbe-128",
+    "video": "08GDCNqRyTI",
+    "baslik": "Size içinizden öyle bir peygamber geldi ki… | Tevbe 128",
+    "gizlilik": "public",
+    "tarih": "2026-11-30T14:27:44+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7713970842909018120",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18149037889593801",
+      "link": "https://www.instagram.com/reel/DgXnqvXuoEX/"
+    },
+    "facebook": {
+      "id": "4542450839234713",
+      "link": "https://www.facebook.com/reel/4542450839234713"
+    }
+  },
+  {
+    "id": "ibrahim-24-25",
+    "video": "BDREBp-EHAA",
+    "baslik": "Güzel söz, kökü sabit güzel bir ağaç gibidir | İbrahim 24-25",
+    "gizlilik": "public",
+    "tarih": "2026-12-01T06:08:35+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714213349491263508",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18041231009655788",
+      "link": "https://www.instagram.com/reel/DgZTUFNz5yK/"
+    },
+    "facebook": {
+      "id": "1660743372463298",
+      "link": "https://www.facebook.com/reel/1660743372463298"
+    }
+  },
+  {
+    "id": "aliimran-26",
+    "video": "gKTCZrw2eO0",
+    "baslik": "Ey mülkün sahibi Allah'ım! | Al-i İmran 26",
+    "gizlilik": "public",
+    "tarih": "2026-12-01T19:26:31+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714418969951684629",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17927887086450877",
+      "link": "https://www.instagram.com/reel/Dgaup4ETN4e/"
+    },
+    "facebook": {
+      "id": "1886597782345693",
+      "link": "https://www.facebook.com/reel/1886597782345693"
+    }
+  },
+  {
+    "id": "enam-162-163",
+    "video": "5LENXq6aHTI",
+    "baslik": "Namazım, ibadetim, hayatım ve ölümüm Allah içindir | En'am 162-163",
+    "gizlilik": "public",
+    "tarih": "2026-12-02T07:17:26+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714601895730612232",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18106460591634444",
+      "link": "https://www.instagram.com/reel/DgcACiNhav6/"
+    },
+    "facebook": {
+      "id": "3736538009855340",
+      "link": "https://www.facebook.com/reel/3736538009855340"
+    }
+  },
+  {
+    "id": "kehf-10",
+    "video": "d0XmadOq11Q",
+    "baslik": "Rabbimiz! Bize katından bir rahmet ver | Kehf 10",
+    "gizlilik": "public",
+    "tarih": "2026-12-02T16:12:55+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714740161209223189",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17922595674531159",
+      "link": "https://www.instagram.com/reel/Dgc9S7Ctv-X/"
+    },
+    "facebook": {
+      "id": "3590052894489102",
+      "link": "https://www.facebook.com/reel/3590052894489102"
+    }
+  },
+  {
+    "id": "zariyat-56",
+    "video": "G6Gpa3VpB-c",
+    "baslik": "Ancak bana kulluk etsinler diye yarattım | Zariyat 56",
+    "gizlilik": "public",
+    "tarih": "2026-12-03T12:04:01+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715047281975691284",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18046311899677018",
+      "link": "https://www.instagram.com/reel/DgfFkYZgkuS/"
+    },
+    "facebook": {
+      "id": "1405260468134931",
+      "link": "https://www.facebook.com/reel/1405260468134931"
+    }
+  },
+  {
+    "id": "aliimran-200",
+    "video": "DIGb9exkESw",
+    "baslik": "Sabredin, sebat gösterin | Al-i İmran 200",
+    "gizlilik": "public",
+    "tarih": "2026-12-03T18:15:48+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715142962301978645",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18124858753736916",
+      "link": "https://www.instagram.com/reel/DgfwIO_CnzG/"
+    },
+    "facebook": {
+      "id": "1180458384499457",
+      "link": "https://www.facebook.com/reel/1180458384499457"
+    }
+  },
+  {
+    "id": "fussilet-34",
+    "video": "X__E5AiiFXk",
+    "baslik": "Kötülüğü en güzel şekilde sav | Fussilet 34",
+    "gizlilik": "public",
+    "tarih": "2026-12-04T08:48:42+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715367527429490695",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18114188759179189",
+      "link": "https://www.instagram.com/reel/DghUBO8ub2f/"
+    },
+    "facebook": {
+      "id": "1852767645735413",
+      "link": "https://www.facebook.com/reel/1852767645735413"
+    }
+  },
+  {
+    "id": "tin-4-6",
+    "video": "03UruG0WOMg",
+    "baslik": "Biz insanı en güzel biçimde yarattık | Tin 4-6",
+    "gizlilik": "public",
+    "tarih": "2026-12-04T18:23:14+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715515942315083783",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18134883544749779",
+      "link": "https://www.instagram.com/reel/DgiVxmuzusb/"
+    },
+    "facebook": {
+      "id": "1061367633028818",
+      "link": "https://www.facebook.com/reel/1061367633028818"
+    }
+  },
+  {
+    "id": "kehf-46",
+    "video": "FgRXI3TLJUU",
+    "baslik": "Kalıcı olan salih amellerdir | Kehf 46",
+    "gizlilik": "public",
+    "tarih": "2026-12-04T19:09:14+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715527753315141653",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18096257987209217",
+      "link": "https://www.instagram.com/reel/DgibCbITZKx/"
+    },
+    "facebook": {
+      "id": "2054303455527719",
+      "link": "https://www.facebook.com/reel/2054303455527719"
+    }
+  },
+  {
+    "id": "fecr-27-30",
+    "video": "XNM3xdgJbFM",
+    "baslik": "Ey huzura ermiş nefis! | Fecr 27-30",
+    "gizlilik": "public",
+    "tarih": "2026-12-05T10:47:21+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715769352540375060",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18194249386409770",
+      "link": "https://www.instagram.com/reel/DgkGarYRRj3/"
+    },
+    "facebook": {
+      "id": "1971923107508751",
+      "link": "https://www.facebook.com/reel/1971923107508751"
+    }
+  },
+  {
+    "id": "ala-14-17",
+    "video": "my0hOdKbAAI",
+    "baslik": "Ahiret daha hayırlı ve daha kalıcıdır | A'la 14-17",
+    "gizlilik": "public",
+    "tarih": "2026-12-05T12:37:41+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715798004602963986",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18665139037022759",
+      "link": "https://www.instagram.com/reel/DgkTBFkzWwA/"
+    },
+    "facebook": {
+      "id": "1147340448168975",
+      "link": "https://www.facebook.com/reel/1147340448168975"
     }
   }
 ]
