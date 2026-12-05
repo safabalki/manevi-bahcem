@@ -27,3 +27,15 @@ jobs:
           INSTAGRAM_APP_ID: ${{ secrets.INSTAGRAM_APP_ID }}
           INSTAGRAM_APP_SECRET: ${{ secrets.INSTAGRAM_APP_SECRET }}
         run: python analiz.py
+      - name: Facebook / Instagram video bazında
+        continue-on-error: true
+        env:
+          INSTAGRAM_APP_ID: ${{ secrets.INSTAGRAM_APP_ID }}
+          INSTAGRAM_APP_SECRET: ${{ secrets.INSTAGRAM_APP_SECRET }}
+        run: python platform_detay.py --json detay.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: detay
+          path: detay.json
+          if-no-files-found: ignore

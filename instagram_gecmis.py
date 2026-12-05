@@ -23,6 +23,11 @@ from gunluk import EN_UZUN_SN, YAYINLANANLAR, oku, KOK
 PLATFORMLAR = {"instagram": instagram.yukle, "facebook": facebook.yukle}
 
 
+# Facebook'ta açık ara en iyi gidenler kısa, tam sureler (2026-12-05: Asr ~200 bin izlenme / 4 bin beğeni, Nasr,
+# Hümeze, Nas). Bunlar izlenme sırasından bağımsız olarak önce gider.
+ONCELIK = ["fatiha", "felak", "ihlas", "kevser", "kafirun", "fil", "kureys", "maun", "kadir", "insirah", "tebbet",
+           "tekasur", "karia", "adiyat", "humeze", "nasr", "nas", "asr", "ayetel-kursi"]
+
 DENEME_SINIRI = 2   # bu kadar başarısız denemeden sonra o platformda atlanır (her akşamı tıkamasın)
 
 
@@ -39,7 +44,7 @@ def sira(yt, acik):
     uygun = [y for y in bekleyen if y["video"] in ist and ist[y["video"]]["gizlilik"] == "public"
              and not ist[y["video"]]["engel"]]
     atlanan = [y["id"] for y in bekleyen if y not in uygun]
-    uygun.sort(key=lambda y: -ist[y["video"]]["izlenme"])
+    uygun.sort(key=lambda y: (y["id"] not in ONCELIK, -ist[y["video"]]["izlenme"]))
     return uygun, atlanan, ist
 
 

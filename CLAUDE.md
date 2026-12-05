@@ -43,8 +43,9 @@ seçme ayetlerden dikey Shorts üretip yükleyen sistem. Kullanıcının hedefi:
 | `instagram.py` | Instagram Reels (Graph API, Facebook Login yolu → dosya rupload.facebook.com'a yüklenir): `--bagla KISA_TOKEN`, `--bilgi`, `out/x.mp4`; süresiz Sayfa token'ı şifreli `instagram-token.enc` (anahtar = SHA256(`INSTAGRAM_APP_SECRET`)) |
 | `.github/workflows/instagram-bagla.yml` | Elle: Graph API Explorer'daki kısa ömürlü token'la hesabı bağlar, isterse deneme Reels'i paylaşır |
 | `facebook.py` | Facebook Sayfası "Manevi Bahçem"e Reels (video_reels API); instagram.py'nin Sayfa token'ını kullanır, bağlarken `pages_manage_posts` verildiyse token'da `facebook: true` olur ve `gunluk.py` paylaşır |
+| `platform_detay.py` | Facebook/Instagram Reels video bazında beğeni/yorum (izlenme izni yok); "Analiz" workflow'u Summary'ye yazar |
 | `analiz.py` | Rapor: süreç (başlangıç, geçen gün, platform başına video sayısı), YouTube/Instagram/Facebook hesap istatistikleri, tema/dilim ortalamaları; TikTok'ta istatistik izni yok (yalnızca taslak sayısı). "Analiz" workflow'u Summary'ye yazar |
-| `instagram_gecmis.py` | Instagram/Facebook'a gitmemiş eski videoları en çok izlenen önce paylaşır. Otomatik: `gunluk.yml` → `ek-isler` işi, `gecmis_sira.py` akşam TR 20-23'te günde 2 video. **GitHub ayrı workflow'lardaki yeni cron'ları hiç tetiklemedi** (iki kez/gün ve saatlik denendi) → zamanlanmış her şey gunluk.yml içinde. "Instagram-Facebook Geçmiş" yalnızca elle |
+| `instagram_gecmis.py` | Instagram/Facebook'a gitmemiş eski videoları paylaşır: önce `ONCELIK`'teki kısa tam sureler, sonra en çok izlenen. Otomatik: `gunluk.yml` → `ek-isler` işi, `gecmis_sira.py` akşam TR 20-23'te günde 2 video. **GitHub ayrı workflow'lardaki yeni cron'ları hiç tetiklemedi** (iki kez/gün ve saatlik denendi) → zamanlanmış her şey gunluk.yml içinde. "Instagram-Facebook Geçmiş" yalnızca elle |
 | `rapor/` | Haftalık analiz (`analiz.py --kaydet`): `rapor/analiz.md` (son) + `rapor/<tarih>.md`; `ek-isler` pazar TR 21:00 sonrası yazar (`analiz_sira.py`). Zamanlanmış Claude görevi buradan okur |
 | `rapor/icerik-fikirleri.md` | Farklı içerik türleri (seri fikirleri, kaynak, risk); haftalık değerlendirmede güncellenir |
 | `web/` | İstatistik sitesi kaynağı (**https://manevibahcem.safabalki.com.tr**, cPanel hesabı `ofosof`, Ofosoft MCP ile yüklenir): `index.html` (veri.json + gecmis.json'u okur), `yukle.php` (PHP 5.6; GitHub Actions OIDC belgesini doğrular, yalnızca bu depo/main yazabilir; paylaşılan şifre yok), `.htaccess`, `logo.webp`; PWA: `manifest.webmanifest`, `sw.js` (veri ağdan, yoksa önbellekten), `ikon-180/192/512.png`. Sunucuya ikili dosya yüklerken base64'ü elle aktarma (bozuluyor) — tek kullanımlık, kendini silen PHP yükleyici + curl kullan |
@@ -179,4 +180,12 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   (uzun). Onay geldiğinde kuyrukta 4 ayet kalmıştı → 18 yeni önde, eski 4 (Hicr 97-99, Teğâbün 11, Rûm 21, Mü'min 44)
   sonda. `MEAL_NOTU` artık parantezsiz "Resulüm" hitabını da yakalıyor (Mü'minûn 118). Bu seri bitince
   Esmâü'l-Hüsnâ / Peygamberlerin duaları serisine geçilecek (kullanıcı kararı).
+- **2026-12-05 platform analizi** (`platform_detay.py`, "Analiz" workflow'u Summary + `detay` artifact): Facebook'ta
+  **Asr ~200 bin izlenme / 4.048 beğeni** (29 Kasım'da geçmiş paylaşımıyla gitti), ardından Nasr 963, Hümeze 832, Nas 710
+  → Facebook'ta açık ara **kısa, tam sureler** tutuyor. Instagram'da Hadîd 1-3 333, Nasr 315, Hucurât 10 274. 8-13 Kasım'da
+  (Sayfa'nın takipçisi yokken) giden tam sureler neredeyse hiç görülmedi: İhlas 5-22, Kevser 3, Fil 7, Kureyş 8, İnşirah 9,
+  Kadir 16, Âyetel Kürsî 26. Fatiha ve Felak hiç gitmemişti. Karar: geçmiş paylaşımında tam sureler önce (`ONCELIK`
+  listesi, `instagram_gecmis.py`) → sırada Fatiha, Felak. Facebook/Instagram izlenme sayısı API'den alınamıyor
+  (read_insights / instagram_manage_insights izni yok) → beğeni kullanılıyor. Tîn tamamı 58,8 sn (sınır üstü); Duhâ
+  tamamı 54 sn (sınır altı, onay bekliyor). Erken giden zayıf tam surelerin yeniden paylaşımı önerildi (onay bekliyor).
 - [ ] Sonra: Günün Hadisi serisi
