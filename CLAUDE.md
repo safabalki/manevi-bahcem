@@ -187,5 +187,5 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   Kadir 16, Âyetel Kürsî 26. Fatiha ve Felak hiç gitmemişti. Karar: geçmiş paylaşımında tam sureler önce (`ONCELIK`
   listesi, `instagram_gecmis.py`) → sırada Fatiha, Felak. Facebook/Instagram izlenme sayısı API'den alınamıyor
   (read_insights / instagram_manage_insights izni yok) → beğeni kullanılıyor. Tîn tamamı 58,8 sn (sınır üstü); Duhâ
-  tamamı 54 sn (sınır altı, onay bekliyor). Erken giden zayıf tam surelerin yeniden paylaşımı önerildi (onay bekliyor).
+  tamamı 54 sn (sınır altı, onay bekliyor). Erken giden zayıf tam surelerin yeniden paylaşımı önerildi → **kullanıcı istemedi** (aynı video sayfada iki kez görünmesin; aynı videoyu bir platformda tekrar paylaşma).
 - [ ] Sonra: Günün Hadisi serisi
