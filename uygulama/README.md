@@ -24,6 +24,6 @@ Bahçe sevap ölçmez; yalnızca devamlılığı gösterir.
 ## Sunucu
 - cPanel `kursitenicom`, kök `~/manevibahcem.com`, PHP 8.3, veritabanı `kursitenicom_mb`.
 - Gizli ayarlar `~/manevibahcem-ayar.php` (depoda yok): `db_*`, `google_id/google_gizli`, `vapid_acik/vapid_ozel`, `cron_anahtar`.
-- Cron: `/opt/cpanel/ea-php83/root/usr/bin/php -q ~/manevibahcem.com/api/cron.php` (son çalışma `~/manevibahcem-cron.log`).
+- Cron: `/opt/alt/php83/usr/bin/php -q ~/manevibahcem.com/api/cron.php` (son çalışma `~/manevibahcem-cron.log`).
 - SSL: hesapta AutoSSL yok; Let's Encrypt elle alındı (bitiş 2027-03-05).
 - Yükleme: tek kullanımlık PHP yükleyici + `curl -F z=@site.zip` (site klasörünün zip'i).

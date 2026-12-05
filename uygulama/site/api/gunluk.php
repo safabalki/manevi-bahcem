@@ -1,7 +1,7 @@
 <?php
 // Günlük kayıtlar: GET ?bas=&son=  |  POST {tarih, veri}  |  POST {toplu: {tarih: veri}}
 declare(strict_types=1);
-require __DIR__ . '/_ortak.php';
+require_once __DIR__ . '/_ortak.php';
 
 $k = mb_kullanici_gerekli();
 $db = mb_db();

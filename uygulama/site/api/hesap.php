@@ -1,7 +1,7 @@
 <?php
 // Hesap: ben | kayit | giris | cikis | ayar
 declare(strict_types=1);
-require __DIR__ . '/_ortak.php';
+require_once __DIR__ . '/_ortak.php';
 
 $islem = $_GET['islem'] ?? '';
 

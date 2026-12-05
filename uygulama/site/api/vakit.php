@@ -1,7 +1,7 @@
 <?php
 // Namaz vakitleri (Diyanet yöntemi, aladhan.com method=13), sunucuda önbellekli. GET ?enlem=&boylam=&tarih=&tz=
 declare(strict_types=1);
-require __DIR__ . '/_ortak.php';
+require_once __DIR__ . '/_ortak.php';
 
 function mb_vakitler(float $enlem, float $boylam, string $tarih, string $tz): ?array
 {

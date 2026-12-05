@@ -1,7 +1,7 @@
 <?php
 // Google ile giriş: yönlendirme ve dönüş (OAuth 2.0, yetkilendirme kodu akışı)
 declare(strict_types=1);
-require __DIR__ . '/_ortak.php';
+require_once __DIR__ . '/_ortak.php';
 
 $a = mb_ayar();
 $id = (string) ($a['google_id'] ?? '');

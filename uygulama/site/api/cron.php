@@ -1,10 +1,10 @@
 <?php
-// Her 5 dakikada bir (cPanel cron): /opt/cpanel/ea-php83/root/usr/bin/php -q ~/manevibahcem.com/api/cron.php
+// Her 5 dakikada bir (cPanel cron): /opt/alt/php83/usr/bin/php -q ~/manevibahcem.com/api/cron.php
 // ya da web üzerinden: https://manevibahcem.com/api/cron.php?anahtar=...
 declare(strict_types=1);
-require __DIR__ . '/_ortak.php';
-require __DIR__ . '/_push.php';
-require __DIR__ . '/vakit.php';
+require_once __DIR__ . '/_ortak.php';
+require_once __DIR__ . '/_push.php';
+require_once __DIR__ . '/vakit.php';
 
 $cli = PHP_SAPI === 'cli';
 if (!$cli && (!hash_equals((string) (mb_ayar()['cron_anahtar'] ?? ''), (string) ($_GET['anahtar'] ?? '')) || empty(mb_ayar()['cron_anahtar']))) {
