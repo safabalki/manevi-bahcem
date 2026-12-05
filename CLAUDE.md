@@ -56,6 +56,7 @@ seçme ayetlerden dikey Shorts üretip yükleyen sistem. Kullanıcının hedefi:
 | `ayetler.json` | Seçme ayetler: `id, sure, bas, son, baslik, kanca, tema, arkaplan(klip id)` |
 | `arkaplanlar.json` | Onaylı Pixabay klipleri: `id, url, sayfa, etiketler, temalar` |
 | `templates/` | HTML şablonları; Edge/Chrome headless ile PNG'ye çevrilir (Arapça harekeler için tarayıcı şart) |
+| `uygulama/` | **manevibahcem.com** web + PWA uygulaması (manevi bahçe): ayrıntı `uygulama/README.md`. Hadisler HadeethEnc'den `uygulama/araclar/hadis_cek.py` ile birebir |
 | `site/` | safabalki.github.io'daki ana sayfa + gizlilik politikası (OAuth için gerekli; ayrı public depoda yayında) |
 
 Teknik notlar: ffmpeg `imageio-ffmpeg` paketinden gelir (sisteme kurulu değil). Tarayıcı yolu `TARAYICI` ortam
@@ -188,4 +189,6 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   listesi, `instagram_gecmis.py`) → sırada Fatiha, Felak. Facebook/Instagram izlenme sayısı API'den alınamıyor
   (read_insights / instagram_manage_insights izni yok) → beğeni kullanılıyor. Tîn tamamı 58,8 sn (sınır üstü); Duhâ
   tamamı 54 sn (sınır altı, onay bekliyor). Erken giden zayıf tam surelerin yeniden paylaşımı önerildi → **kullanıcı istemedi** (aynı video sayfada iki kez görünmesin; aynı videoyu bir platformda tekrar paylaşma).
+- **2026-12-05:** manevibahcem.com uygulaması başladı (kullanıcı tasarımı onayladı): `kursitenicom` hesabı, PHP 8.3 + MySQL,
+  e-posta ve Google girişi (sivascicekcilik.net'teki OfoSoft OAuth istemcisi), Web Push bildirimleri. Bkz. `uygulama/README.md`.
 - [ ] Sonra: Günün Hadisi serisi

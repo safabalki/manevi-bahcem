@@ -1,0 +1,45 @@
+{
+ "not": "Etiketler yalnızca görev adıdır; dini bilgi hadis kayıtlarından (hadisler.json, HadeethEnc) gelir.",
+ "vakitler": [
+  {"id": "sabah", "ad": "Sabah", "api": "Fajr"},
+  {"id": "ogle", "ad": "Öğle", "api": "Dhuhr"},
+  {"id": "ikindi", "ad": "İkindi", "api": "Asr"},
+  {"id": "aksam", "ad": "Akşam", "api": "Maghrib"},
+  {"id": "yatsi", "ad": "Yatsı", "api": "Isha"}
+ ],
+ "gorevler": [
+  {"id": "sabah", "katman": "farz", "tur": "vakit", "ad": "Sabah namazı", "hadisler": [5435, 3366]},
+  {"id": "ogle", "katman": "farz", "tur": "vakit", "ad": "Öğle namazı", "hadisler": [3365, 3591]},
+  {"id": "ikindi", "katman": "farz", "tur": "vakit", "ad": "İkindi namazı", "hadisler": [3365, 3591]},
+  {"id": "aksam", "katman": "farz", "tur": "vakit", "ad": "Akşam namazı", "hadisler": [3365, 3591]},
+  {"id": "yatsi", "katman": "farz", "tur": "vakit", "ad": "Yatsı namazı", "hadisler": [3366, 3591]},
+
+  {"id": "s_sabah", "katman": "sunnet", "tur": "tik", "ad": "Sabah namazının sünneti", "vakit": "sabah", "hadisler": [3440, 3062]},
+  {"id": "s_ogle_once", "katman": "sunnet", "tur": "tik", "ad": "Öğlenin ilk sünneti", "vakit": "ogle", "hadisler": [11249, 3062, 11251]},
+  {"id": "s_ogle_sonra", "katman": "sunnet", "tur": "tik", "ad": "Öğlenin son sünneti", "vakit": "ogle", "hadisler": [3062, 11251]},
+  {"id": "s_aksam", "katman": "sunnet", "tur": "tik", "ad": "Akşamın sünneti", "vakit": "aksam", "hadisler": [3062]},
+  {"id": "s_yatsi", "katman": "sunnet", "tur": "tik", "ad": "Yatsının son sünneti", "vakit": "yatsi", "hadisler": [3062]},
+
+  {"id": "vitir", "katman": "gece", "tur": "tik", "ad": "Vitir namazı", "hadisler": [4538, 11263]},
+  {"id": "gece", "katman": "gece", "tur": "tik", "ad": "Gece namazı", "hadisler": [11261]},
+  {"id": "kusluk", "katman": "gece", "tur": "tik", "ad": "Kuşluk namazı", "hadisler": [4538]},
+
+  {"id": "tesbihat", "katman": "zikir", "tur": "sayi", "en_cok": 5, "ad": "Namaz sonrası tesbihat", "birim": "namaz", "hadisler": [10948]},
+  {"id": "kursi", "katman": "zikir", "tur": "sayi", "en_cok": 5, "ad": "Namaz sonrası Âyetelkürsî", "birim": "namaz", "hadisler": [10950]},
+  {"id": "istigfar", "katman": "zikir", "tur": "tik", "ad": "Seyyidü'l-istiğfar", "hadisler": [5503]},
+
+  {"id": "kuran", "katman": "kuran", "tur": "sayi", "en_cok": 40, "ad": "Kur'an okuma", "birim": "sayfa", "hadisler": [6275, 5845]},
+
+  {"id": "oruc", "katman": "oruc", "tur": "tik", "ad": "Oruç", "hadisler": [4196, 5908, 4538]}
+ ],
+ "bildirimler": {
+  "sabah": {"hadisler": [5435]},
+  "ogle": {"hadisler": [11251]},
+  "ikindi": {"hadisler": [3365]},
+  "aksam": {"hadisler": [3591]},
+  "yatsi": {"hadisler": [3366]},
+  "cuma": {"hadisler": [3711]},
+  "oruc": {"hadisler": [5908]},
+  "kuran": {"hadisler": [6275, 5845]}
+ }
+}
