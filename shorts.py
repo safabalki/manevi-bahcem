@@ -167,6 +167,9 @@ def arkaplan_girdisi(kayit, tema, is_klasoru, toplam, kare):
         zemin = ["-stream_loop", "-1", "-t", f"{toplam:.3f}", "-i", str(video)]
         filtre = (f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps={FPS},"
                   f"drawbox=c=black@0.15:t=fill,vignette=PI/5,format=rgba[zemin]")
+        if kayit.get("stil") == "cerceve":
+            # Çerçeveli görünümde arka plan yumuşak bulanık ve biraz daha koyu: göz karttaki yazıya gider.
+            filtre = filtre.replace("drawbox=c=black@0.15", "gblur=sigma=7,drawbox=c=black@0.28")
     else:
         png = is_klasoru / "arkaplan.png"
         html_resim("arkaplan.html", {"renkler": tema}, png, 2160, 3840)
@@ -215,7 +218,10 @@ def video_uret(kayit):
         liste = []
         for k in range(len(a["kelimeler"])):
             png = is_klasoru / f"ayet-{a['no']}-{k}.png"
-            html_resim("ayet.html", {
+            html_resim("ayet2.html" if kayit.get("stil") == "cerceve" else "ayet.html", {
+                "sure_basligi": f"{sure_adi} Suresi",
+                "ayet_sirasi": a["no"] - bas,
+                "ayet_sayisi": son - bas + 1,
                 "ust": f"{sure_adi} Suresi · {a['no']}. Ayet",
                 "kelimeler": a["kelimeler"],
                 "aktif": k,

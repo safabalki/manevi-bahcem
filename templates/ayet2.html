@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  /* İkinci görünüm ("cerceve"): mushaf sayfası havası — süslü altın çerçeve, serif meal, ayet ilerleme noktaları.
+     Aynı sureyi farklı görünümle yeniden üretmek için (kullanıcı onayı: aynı video iki kez paylaşılmaz). */
+  @font-face { font-family: "Amiri Quran"; src: url("/*FONTS*/AmiriQuran-Regular.ttf"); }
+  @font-face { font-family: "Montserrat"; src: url("/*FONTS*/Montserrat.ttf"); font-weight: 100 900; }
+  @font-face { font-family: "Playfair"; src: url("/*FONTS*/PlayfairDisplay.ttf"); font-weight: 400 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  /* Başlık kartın içinde: ilk 3 sn üstte çıkan kanca yazısıyla çakışmasın. */
+  .ust { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: -8px; }
+  .baslik { font: 700 52px "Playfair"; color: var(--altin); }
+  .noktalar { display: flex; justify-content: center; gap: 14px; }
+  .noktalar i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--altin); opacity: .8; }
+  .noktalar i.dolu { background: var(--altin); opacity: 1; }
+  .alan {
+    position: absolute; left: 70px; right: 140px; top: 400px; bottom: 560px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .kart {
+    position: relative; width: 100%; box-sizing: border-box; padding: 64px 54px 56px;
+    background: linear-gradient(180deg, rgba(8,14,12,.62), rgba(8,14,12,.78));
+    border: 3px solid var(--altin); border-radius: 26px;
+    box-shadow: 0 0 0 10px rgba(0,0,0,.25), inset 0 0 0 10px rgba(0,0,0,.15), inset 0 0 0 12px var(--altin-soluk),
+                0 30px 80px rgba(0,0,0,.55);
+    display: flex; flex-direction: column; align-items: center; text-align: center; gap: 36px;
+  }
+  .kose { position: absolute; width: 46px; height: 46px; border-color: var(--altin); border-style: solid; }
+  .kose.a { top: 22px; left: 22px; border-width: 4px 0 0 4px; border-radius: 14px 0 0 0; }
+  .kose.b { top: 22px; right: 22px; border-width: 4px 4px 0 0; border-radius: 0 14px 0 0; }
+  .kose.c { bottom: 22px; left: 22px; border-width: 0 0 4px 4px; border-radius: 0 0 0 14px; }
+  .kose.d { bottom: 22px; right: 22px; border-width: 0 4px 4px 0; border-radius: 0 0 14px 0; }
+  .arapca { font-family: "Amiri Quran"; direction: rtl; line-height: 1.85; }
+  .arapca span { white-space: nowrap; }
+  .okundu { color: var(--altin); }
+  .aktif { color: #fff; text-shadow: 0 0 12px var(--altin), 0 0 30px var(--altin); }
+  .bekliyor { color: rgba(255,255,255,.45); }
+  .no { color: var(--altin); }
+  .ayrac { display: flex; align-items: center; gap: 16px; color: var(--altin); font-size: 26px; }
+  .ayrac::before, .ayrac::after { content: ""; width: 120px; height: 2px; background: var(--altin); opacity: .7; }
+  .meal { font-family: "Playfair"; font-style: italic; font-weight: 500; line-height: 1.32; color: #fdf8ec; }
+  .kanal {
+    position: absolute; left: 0; right: 0; bottom: 500px; text-align: center;
+    font: 600 26px "Montserrat"; letter-spacing: .18em; color: rgba(255,255,255,.6);
+  }
+</style>
+</head>
+<body>
+<div class="alan" id="alan"><div class="kart" id="kart">
+  <div class="kose a"></div><div class="kose b"></div><div class="kose c"></div><div class="kose d"></div>
+  <div class="ust"><div class="baslik" id="baslik"></div><div class="noktalar" id="noktalar"></div></div>
+  <div class="arapca" id="arapca"></div>
+  <div class="ayrac">۞</div>
+  <div class="meal" id="meal"></div>
+</div></div>
+<div class="kanal" id="kanal"></div>
+<script>
+  const D = /*DATA*/;
+  const kok = document.documentElement.style;
+  kok.setProperty('--altin', D.altin);
+  kok.setProperty('--altin-soluk', D.altin + '55');
+  document.getElementById('baslik').textContent = D.sure_basligi;
+  document.getElementById('meal').textContent = D.meal;
+  document.getElementById('kanal').textContent = D.kanal;
+  const nk = document.getElementById('noktalar');
+  for (let i = 0; i < D.ayet_sayisi; i++) {
+    const n = document.createElement('i');
+    if (i <= D.ayet_sirasi) n.className = 'dolu';
+    nk.appendChild(n);
+  }
+  if (D.ayet_sayisi > 12) nk.style.display = 'none';
+
+  const ar = document.getElementById('arapca');
+  D.kelimeler.forEach((k, i) => {
+    const s = document.createElement('span');
+    s.className = i < D.aktif ? 'okundu' : i === D.aktif ? 'aktif' : 'bekliyor';
+    s.textContent = k;
+    if (i === D.kelimeler.length - 1) {
+      const no = document.createElement('span');
+      no.className = 'no';
+      no.textContent = ' ' + D.ayet_no;
+      s.appendChild(no);
+    }
+    ar.append(s, ' ');
+  });
+
+  function sigdir() {
+    const alan = document.getElementById('alan'), kart = document.getElementById('kart');
+    const tr = document.getElementById('meal');
+    let a = 108, t = 64;
+    const uygula = () => { ar.style.fontSize = a + 'px'; tr.style.fontSize = t + 'px'; };
+    uygula();
+    while (kart.offsetHeight > alan.clientHeight && t > 28) { a -= 4; t -= 2.5; uygula(); }
+  }
+  document.fonts.ready.then(sigdir);
+</script>
+</body>
+</html>
