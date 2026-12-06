@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manevi Bahçem</title>
+<meta name="description" content="İbadetlerinle büyüyen manevi bahçen. Beş vakit namaz, sünnetler, zikir ve Kur'an takibi; her teşvik sahih kaynağıyla.">
+<meta name="theme-color" content="#3f7d4a">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/ikon/ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ikon/ikon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Manevi Bahçem">
+<link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body>
+<header class="ust">
+  <h1>Manevi Bahçem</h1>
+  <button id="yukle" type="button" class="ikincil kucuk" hidden>Uygulamayı yükle</button>
+</header>
+
+<main>
+  <section id="sekme-bahce" class="sekme">
+    <div class="bahce-kart">
+      <svg id="bahce" role="img" aria-label="Manevi bahçen"></svg>
+      <button id="seviye-bilgi" type="button" class="seviye"><span id="seviye-ad">Tohum</span></button>
+    </div>
+    <p class="seviye-acik"><span id="seviye-acik"></span> <button type="button" id="ilke-oku" class="baglanti">Bu bahçe neyi gösterir?</button></p>
+    <p class="ilke">Bahçen ibadetlerindeki devamlılığı gösterir; karşılığını veren Allah'tır.</p>
+
+    <div class="tesvik-kutu">
+      <p id="siradaki" class="siradaki"></p>
+      <div id="tesvik"></div>
+    </div>
+
+    <div class="tarih-sec">
+      <button id="onceki" type="button" aria-label="Önceki gün">‹</button>
+      <h2 id="tarih">Bugün</h2>
+      <button id="sonraki" type="button" aria-label="Sonraki gün">›</button>
+    </div>
+    <div id="gorevler"></div>
+  </section>
+
+  <section id="sekme-hafta" class="sekme" hidden>
+    <h2>Son 7 gün</h2>
+    <div id="hafta-tablo" class="hafta"></div>
+    <p id="hafta-ozet"></p>
+    <div class="kart">
+      <h3>Bahçe nasıl büyür?</h3>
+      <p>Önce farz namazlar bahçenin kendisini kurar; sünnetler, zikir ve Kur'an onu süsler. Bu sıra şu kudsî hadise dayanır: kul Allah'a farzlardan daha sevimli bir şeyle yaklaşamaz, sonra nafilelerle yaklaşmaya devam eder.</p>
+      <ol class="seviye-liste">
+        <li><b>Tohum</b>: başlangıç</li>
+        <li><b>Fidan</b>: son 7 günde farzların %40'ı</li>
+        <li><b>Bahçe</b>: farzların %70'i</li>
+        <li><b>Bağ</b>: farzların %90'ı ve seçtiğin sünnetlerin yarısı</li>
+        <li><b>Bostan</b>: farzların %95'i, sünnetlerin %80'i ve 5 gün Kur'an hedefi</li>
+      </ol>
+      <p class="ince">Özel hâl günleri ve muaf vakitler hesaba katılmaz. Seri sıfırlanmaz: bir gün aksamak bahçeni yok etmez, “az da olsa devamlı olan” esas alınır.</p>
+      <p><button type="button" class="baglanti" data-hadis="6337,5845">Kaynakları gör</button></p>
+    </div>
+  </section>
+
+  <section id="sekme-kaynaklar" class="sekme" hidden>
+    <h2>Kaynaklar</h2>
+    <div class="kart">
+      <p>Uygulamadaki her teşvik metni <a href="https://hadeethenc.com/tr" target="_blank" rel="noopener">HadeethEnc</a> (Hadis Ansiklopedisi) Türkçe çevirisinden birebir alınır. Yalnızca <b>sahih</b> ve <b>hasen</b> dereceli hadisler kullanılır; derece ve kaynak her metnin altında yazar. Metinler elle ya da yapay zekâyla yazılmaz, kendi yorumumuzu eklemeyiz.</p>
+      <p>Namaz vakitleri Diyanet İşleri Başkanlığı'nın hesap yöntemiyle (aladhan.com, yöntem 13) bulunur; yerel takviminizle bir iki dakika fark olabilir.</p>
+    </div>
+    <div id="kaynak-liste"></div>
+  </section>
+
+  <section id="sekme-ayarlar" class="sekme" hidden>
+    <h2>Ayarlar</h2>
+    <div class="kart"><h3>Hesap</h3><div id="hesap-alan"></div></div>
+
+    <div class="kart">
+      <h3>Hedefler</h3>
+      <label class="satir">Günlük Kur'an hedefi
+        <select id="kuran-hedef">
+          <option value="0">Yok</option><option value="1">1 sayfa</option><option value="2">2 sayfa</option>
+          <option value="5">5 sayfa</option><option value="10">10 sayfa</option><option value="20">20 sayfa (1 cüz)</option>
+        </select>
+      </label>
+      <label class="satir">Cinsiyet
+        <select id="cinsiyet"><option value="">Belirtmek istemiyorum</option><option value="k">Kadın</option><option value="e">Erkek</option></select>
+      </label>
+      <p class="ince">Kadın seçilirse “özel hâl” günlerinde namazlar muaf işaretlenebilir ve bahçe solmaz.</p>
+      <h4>Takip ettiğim ibadetler</h4>
+      <p class="ince">Farz namazlar her zaman görünür. Diğerlerini adım adım ekleyebilirsin.</p>
+      <div id="gorunur-liste" class="secenekler"></div>
+    </div>
+
+    <div class="kart">
+      <h3>Konum ve vakitler</h3>
+      <p>Konum: <b id="konum-ad"></b></p>
+      <button id="konum-degistir" type="button" class="ikincil">Konumu değiştir</button>
+    </div>
+
+    <div class="kart" id="bildirim-ayar">
+      <h3>Bildirimler</h3>
+      <p id="bildirim-durum" class="ince"></p>
+      <button id="bildirim-ac" type="button">Bildirimleri aç</button>
+      <h4>Vakit girince hatırlat</h4>
+      <div id="bildirim-vakit" class="secenekler yatay">
+        <label><input type="checkbox" value="sabah"> Sabah</label>
+        <label><input type="checkbox" value="ogle"> Öğle</label>
+        <label><input type="checkbox" value="ikindi"> İkindi</label>
+        <label><input type="checkbox" value="aksam"> Akşam</label>
+        <label><input type="checkbox" value="yatsi"> Yatsı</label>
+      </div>
+      <label class="satir"><span><input type="checkbox" id="bildirim-cuma"> Perşembe akşamı Cuma hatırlatması</span></label>
+      <label class="satir"><span><input type="checkbox" id="bildirim-oruc"> Pazar ve Çarşamba akşamı oruç hatırlatması</span></label>
+      <label class="satir">Kur'an hatırlatma saati <input type="time" id="bildirim-kuran"></label>
+      <p class="ince">Her bildirimde o vakte ait bir hadisin başlığı ve kaynağı yer alır. iPhone'da bildirim için uygulamayı Safari'den “Ana Ekrana Ekle” ile yükleyin.</p>
+    </div>
+    <p class="ince ortala">Manevi Bahçem · <a href="https://www.youtube.com/@manevibahcem" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/manevibahcem.tr" target="_blank" rel="noopener">Instagram</a></p>
+  </section>
+</main>
+
+<nav class="alt">
+  <button type="button" data-sekme="bahce" aria-current="page"><span aria-hidden="true">🌳</span>Bahçem</button>
+  <button type="button" data-sekme="hafta"><span aria-hidden="true">📅</span>Hafta</button>
+  <button type="button" data-sekme="kaynaklar"><span aria-hidden="true">📖</span>Kaynaklar</button>
+  <button type="button" data-sekme="ayarlar"><span aria-hidden="true">⚙️</span>Ayarlar</button>
+</nav>
+
+<dialog id="pencere">
+  <div class="pencere-ust"><h3 id="pencere-baslik"></h3><button id="pencere-kapat" type="button" aria-label="Kapat">×</button></div>
+  <div id="pencere-icerik"></div>
+</dialog>
+
+<dialog id="kurulum">
+  <div class="kurulum-adim">
+    <h2>Hoş geldin</h2>
+    <p>Manevi Bahçem, ibadetlerindeki devamlılığı bir bahçe olarak gösterir. Önce farz namazlar bahçenin ağaçlarını büyütür; sünnetler, zikir ve Kur'an onu süsler.</p>
+    <p>Bahçe sevap ölçmez. Amellerin karşılığını yalnızca Allah bilir; burası sana hatırlatan ve teşvik eden bir defter.</p>
+    <p class="ince">Her teşvik metni sahih ya da hasen bir hadise dayanır ve kaynağı yanında yazar.</p>
+    <button type="button" data-ileri>Başlayalım</button>
+  </div>
+  <div class="kurulum-adim" hidden>
+    <h2>Seni tanıyalım</h2>
+    <p>Beş vakit namazı ne sıklıkla kılabiliyorsun? Buna göre küçük başlayıp adım adım ilerleyelim.</p>
+    <div class="secenekler">
+      <label><input type="radio" name="siklik" value="her" checked> Her gün kılıyorum</label>
+      <label><input type="radio" name="siklik" value="cogu"> Çoğu gün</label>
+      <label><input type="radio" name="siklik" value="yeni"> Ara sıra / yeni başlıyorum</label>
+    </div>
+    <label class="satir">Günde kaç sayfa Kur'an okumak istersin?
+      <select id="kurulum-kuran"><option value="0">Şimdilik yok</option><option value="1">1</option><option value="2" selected>2</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select>
+    </label>
+    <label class="satir">Cinsiyet (isteğe bağlı)
+      <select id="kurulum-cinsiyet"><option value="">Belirtmek istemiyorum</option><option value="k">Kadın</option><option value="e">Erkek</option></select>
+    </label>
+    <button type="button" id="kurulum-bitir">Bahçemi aç</button>
+    <p class="ince">Sonra namaz vakitleri için konumunu soracağız. Hepsini Ayarlar'dan değiştirebilirsin.</p>
+  </div>
+</dialog>
+
+<template id="hesap-sablon">
+  <p class="ince">Giriş yapmadan da kullanabilirsin; kayıtların bu cihazda kalır. Giriş yaparsan kayıtların hesabına taşınır ve her cihazdan görünür.</p>
+  <a id="google-giris" class="google" href="/api/google.php">Google ile giriş yap</a>
+  <form id="giris-form" class="form">
+    <label id="ad-alan" hidden>Adın <input name="ad" autocomplete="given-name" maxlength="60"></label>
+    <label>E-posta <input name="eposta" type="email" autocomplete="email" required></label>
+    <label>Şifre <input name="sifre" type="password" autocomplete="current-password" minlength="8" required></label>
+    <p class="form-hata" role="alert"></p>
+    <div class="dugmeler">
+      <button type="submit" value="giris">Giriş yap</button>
+      <button type="submit" value="kayit" id="kayit-ac" class="ikincil">Yeni hesap aç</button>
+    </div>
+  </form>
+</template>
+
+<script src="/bahce.js?v=1"></script>
+<script src="/app.js?v=1"></script>
+</body>
+</html>

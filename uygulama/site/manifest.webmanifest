@@ -1,0 +1,16 @@
+{
+  "name": "Manevi Bahçem",
+  "short_name": "Manevi Bahçem",
+  "description": "İbadetlerinle büyüyen manevi bahçen.",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ea",
+  "theme_color": "#3f7d4a",
+  "icons": [
+    {"src": "/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
