@@ -252,6 +252,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7701652158294345746",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18042326081846036",
+      "link": "https://www.instagram.com/reel/DgnpDKqRqqw/",
+      "gecmis": true,
+      "tarih": "2026-12-06"
+    },
+    "facebook": {
+      "id": "2207038503251737",
+      "link": "https://www.facebook.com/reel/2207038503251737",
+      "gecmis": true,
+      "tarih": "2026-12-06"
     }
   },
   {
@@ -286,6 +298,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7701798342927026196",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18110815571198024",
+      "link": "https://www.instagram.com/reel/DgnotTJhhsL/",
+      "gecmis": true,
+      "tarih": "2026-12-06"
+    },
+    "facebook": {
+      "id": "1772656127548848",
+      "link": "https://www.facebook.com/reel/1772656127548848",
+      "gecmis": true,
+      "tarih": "2026-12-06"
     }
   },
   {
@@ -779,7 +803,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 10 dakikada işlemedi"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1164315643221929",
@@ -1804,6 +1830,78 @@
     "facebook": {
       "id": "1147340448168975",
       "link": "https://www.facebook.com/reel/1147340448168975"
+    }
+  },
+  {
+    "id": "duha",
+    "video": "IV9NRaX7G5o",
+    "baslik": "Duhâ Suresi (tamamı) | Duha 1-11",
+    "gizlilik": "public",
+    "tarih": "2026-12-05T19:21:08+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715898864797157428",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+    },
+    "facebook": {
+      "id": "2422947638517378",
+      "link": "https://www.facebook.com/reel/2422947638517378"
+    }
+  },
+  {
+    "id": "bakara-1-4",
+    "video": "GQBgMn69f5Q",
+    "baslik": "Bakara'nın başı: Bunda şüphe yok | Bakara 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-06T10:30:33+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716136447945836550",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+    },
+    "facebook": {
+      "id": "1479809587575390",
+      "link": "https://www.facebook.com/reel/1479809587575390"
+    }
+  },
+  {
+    "id": "tekvir-1-14",
+    "video": "kBV0cop9Fek",
+    "baslik": "Güneş katlanıp dürüldüğünde | Tekvir 1-14",
+    "gizlilik": "public",
+    "tarih": "2026-12-06T12:39:37+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716169379943335988",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+    },
+    "facebook": {
+      "id": "1006132345415943",
+      "link": "https://www.facebook.com/reel/1006132345415943"
+    }
+  },
+  {
+    "id": "kalem-1-4",
+    "video": "wlAOfUQ8nvQ",
+    "baslik": "Sen elbette yüce bir ahlak üzeresin | Kalem 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-06T19:19:40+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716272308532578324",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+    },
+    "facebook": {
+      "id": "1896503361352631",
+      "link": "https://www.facebook.com/reel/1896503361352631"
     }
   }
 ]
