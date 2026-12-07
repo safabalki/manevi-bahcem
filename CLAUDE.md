@@ -191,4 +191,16 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
 - **2026-12-05:** Kullanıcı **Duhâ tamamını** (93:1-11, 54,3 sn, 58 sn sınırının altında) onayladı → kuyruğun en önüne
   eklendi. "Farklı görünüm" denemesi: `templates/ayet2.html` (çerçeveli mushaf havası, `stil: "cerceve"`), örnek
   İhlas videosu kullanıcı onayı bekliyor; beğenilirse erken zayıf kalan tam sureler yeni görünümle FB/IG'ye gidecek.
+- **2026-12-07 haftalık analiz** (rapor/2026-12-06.md): YouTube 260 → **295 abone** (+35), kanal 41.951 → **53.917**
+  izlenme (+12 bin), 109 video, 5.608 beğeni, 45 yorum, medyan 433. Instagram 53 → **87 takipçi**, 69 Reels; Facebook
+  657 → **1.939 takipçi** (+1.282, Asr etkisi sürüyor; son 50 Reels 13.138 beğeni). Güçlü yeniler: Al-i İmrân 200 1.060
+  (3 gün), Tîn 4-6 995 (2 gün), Kehf 10 926, Fussilet 34 820, Bakara 1-4 817 ve Tekvîr 1-14 809 (yarım günde), Duhâ
+  tamamı 801 (1 gün). Tema: zikir/iman/tefekkür en iyi; tevekkül (119), aile (194), tövbe, koruma en zayıf. Dilim: öğle
+  yine en iyi (ort. 612, günlük 147), akşam 497, sabah 379. Anormal düşük: **Fecr 27-30 12 izlenme / 1,4 gün** (aynı
+  video Instagram'da 210 beğeni) → Studio kontrolü istendi; Kalem 1-4 henüz yarım günlük. Instagram'da son 4 video
+  (Duhâ, Bakara 1-4, Tekvîr, Kalem) 20 dakikada işlenmedi → geçmiş paylaşımı yeniden dener (2 deneme). Facebook ve
+  TikTok'ta hata yok. Geçmiş paylaşımı çalışıyor (Fatiha, Felak, Asr, Bakara 153, Âl-i İmrân 139… gitti). Karar: kuyruk
+  sırası korunuyor (bilinen sure başları önde, Rûm 21 / Mü'min 44 sonda); kuyrukta 19 ayet (~7 gün) → Esmâü'l-Hüsnâ /
+  Peygamberlerin duaları adayları gelecek hafta onaya sunulmalı (not: Enbiya 87, 83-84, A'raf 23 gibi dua ayetleri
+  YouTube'da zayıf kaldı, 250-300).
 - [ ] Sonra: Günün Hadisi serisi
