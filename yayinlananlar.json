@@ -1883,7 +1883,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1006132345415943",
@@ -1977,7 +1979,10 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "id": "17924420334241268",
+      "link": "https://www.instagram.com/reel/Dg0j_lwtW4b/",
+      "gecmis": true,
+      "tarih": "2026-12-11"
     },
     "facebook": {
       "id": "1744298170606596",
