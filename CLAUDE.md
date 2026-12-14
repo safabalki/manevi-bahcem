@@ -203,4 +203,18 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   sırası korunuyor (bilinen sure başları önde, Rûm 21 / Mü'min 44 sonda); kuyrukta 19 ayet (~7 gün) → Esmâü'l-Hüsnâ /
   Peygamberlerin duaları adayları gelecek hafta onaya sunulmalı (not: Enbiya 87, 83-84, A'raf 23 gibi dua ayetleri
   YouTube'da zayıf kaldı, 250-300).
+- **2026-12-14 haftalık analiz** (rapor/2026-12-14.md): YouTube 295 → **327 abone** (+32), kanal 53.917 → **66.697**
+  izlenme (+12,8 bin), 122 video, medyan 510 (önceki 433). Instagram 87 → **114 takipçi** (100'ü geçti), 83 Reels;
+  Facebook 1.939 → **2.331 takipçi** (Felak geçmiş paylaşımıyla 1.702 beğeni, Duhâ 686). Bilinen sure başları serisi
+  çok iyi: Müzzemmil 1-5 1.046 (2 gün), İnşikâk 1-6 1.018, Kalem 1-4 995 (geçen hafta yarım günde 10'du, düzeldi),
+  Furkan 1-2 910, Leyl 1-7 905 (1 gün), Kıyâmet 1-4 857, Beyyine 7-8 847, Târık 1-4 810 (17 saat), Müddessir 1-7 772;
+  zayıf: İnfitâr 1-5 349, Kehf 110 580, Cuma 9-10 570. Tema: iman/zikir önde, tefekkür/ibadet yükseldi; tevekkül, aile,
+  tövbe, koruma en zayıf. Dilim: öğle ort. 647, akşam 549, sabah 426. Anormal: **Fecr 27-30 hâlâ 22 izlenme / 8,6 gün**
+  → muhtemel kısıtlama, Studio kontrolü yeniden istendi. Instagram: Kehf 110 da işlenemedi (2 deneme); Duhâ, Bakara 1-4,
+  Tekvîr, Kalem'in hatası yeniden denenmemiş görünüyor (kayıtta `deneme` yok). Facebook/TikTok hata yok. Geçmiş
+  paylaşımı çalışıyor ama seyrek (Furkan 1-2, Bakara 155-157, Nahl 97). Kuyruk sırası korunuyor; **kuyrukta 6 ayet**
+  (~2-3 gün) → Esmâü'l-Hüsnâ + bilinen sure başlarından 18 aday önerildi (süreler ölçüldü, onay bekliyor): A'râf 180
+  (21 sn), Tâhâ 8 (10), Bakara 163 (12), Âl-i İmrân 18 (23), Şûrâ 11 (25), Mü'min 1-3 (27), Hadîd 4 (34), Bürûc 12-16
+  (29), En'âm 103 (10), Zümer 62-63 (29), Furkan 58 (13), Teğâbün 1 (15), Ra'd 9 (8), Bakara 284 (31), Beled 1-4 (20),
+  Fecr 1-5 (13), Mutaffifîn 1-6 (42). Elenen: İsra 110-111 (47 sn), Hac 62 (meal parantezle başlıyor).
 - [ ] Sonra: Günün Hadisi serisi
