@@ -217,4 +217,7 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   (21 sn), Tâhâ 8 (10), Bakara 163 (12), Âl-i İmrân 18 (23), Şûrâ 11 (25), Mü'min 1-3 (27), Hadîd 4 (34), Bürûc 12-16
   (29), En'âm 103 (10), Zümer 62-63 (29), Furkan 58 (13), Teğâbün 1 (15), Ra'd 9 (8), Bakara 284 (31), Beled 1-4 (20),
   Fecr 1-5 (13), Mutaffifîn 1-6 (42). Elenen: İsra 110-111 (47 sn), Hac 62 (meal parantezle başlıyor).
+- **2026-12-14:** Kullanıcı 17 adayın hepsini onayladı → kuyruğa eklendi (Esmâ ayetleri arasına Beled 1-4, Fecr 1-5,
+  Mutaffifîn 1-6 serpiştirildi; klipler temaya göre en az kullanılandan). Eski 4 (Hicr 97-99, Teğâbün 11, Rûm 21,
+  Mü'min 44) yine sonda. Kuyrukta 21 ayet (~8 gün).
 - [ ] Sonra: Günün Hadisi serisi
