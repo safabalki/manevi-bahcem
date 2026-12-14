@@ -186,9 +186,10 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "id": "18004597485051708",
+      "link": "https://www.instagram.com/reel/Dg3GAimKeK1/",
       "gecmis": true,
-      "deneme": 1
+      "tarih": "2026-12-12"
     },
     "facebook": {
       "id": "1130409033211483",
@@ -654,6 +655,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7705819669873068053",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17918046084285979",
+      "link": "https://www.instagram.com/reel/Dg3GQWTqLH3/",
+      "gecmis": true,
+      "tarih": "2026-12-12"
+    },
+    "facebook": {
+      "id": "1888580682280864",
+      "link": "https://www.facebook.com/reel/1888580682280864",
+      "gecmis": true,
+      "tarih": "2026-12-12"
     }
   },
   {
@@ -1843,7 +1856,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "2422947638517378",
@@ -1861,7 +1876,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1479809587575390",
@@ -1879,7 +1896,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1006132345415943",
@@ -1897,11 +1916,263 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1896503361352631",
       "link": "https://www.facebook.com/reel/1896503361352631"
+    }
+  },
+  {
+    "id": "cuma-9-10",
+    "video": "Vwt1yGKivKo",
+    "baslik": "Cuma namazına çağrıldığınızda Allah'ı anmaya koşun | Cuma 9-10",
+    "gizlilik": "public",
+    "tarih": "2026-12-07T11:40:06+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716525249433225217",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17925346008531615",
+      "link": "https://www.instagram.com/reel/DgpWCxxBJme/"
+    },
+    "facebook": {
+      "id": "4667340796836907",
+      "link": "https://www.facebook.com/reel/4667340796836907"
+    }
+  },
+  {
+    "id": "kehf-110",
+    "video": "k9x1hK30tRQ",
+    "baslik": "Rabbine yaptığı ibadete kimseyi ortak etmesin | Kehf 110",
+    "gizlilik": "public",
+    "tarih": "2026-12-07T14:14:38+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716565065389885447",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
+    },
+    "facebook": {
+      "id": "1552219223624499",
+      "link": "https://www.facebook.com/reel/1552219223624499"
+    }
+  },
+  {
+    "id": "beyyine-7-8",
+    "video": "dv-jJuv3k3A",
+    "baslik": "Allah onlardan razı, onlar da O'ndan razı | Beyyine 7-8",
+    "gizlilik": "public",
+    "tarih": "2026-12-08T04:40:20+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716787879313377281",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17981706345153699",
+      "link": "https://www.instagram.com/reel/DgrK2fHOKec/"
+    },
+    "facebook": {
+      "id": "2198106427470578",
+      "link": "https://www.facebook.com/reel/2198106427470578"
+    }
+  },
+  {
+    "id": "furkan-1-2",
+    "video": "H8kWPW8TgpA",
+    "baslik": "Hakkı batıldan ayıran Kur'an'ı indiren ne yücedir | Furkan 1-2",
+    "gizlilik": "public",
+    "tarih": "2026-12-08T13:20:12+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716922111482333205",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17924420334241268",
+      "link": "https://www.instagram.com/reel/Dg0j_lwtW4b/",
+      "gecmis": true,
+      "tarih": "2026-12-11"
+    },
+    "facebook": {
+      "id": "1744298170606596",
+      "link": "https://www.facebook.com/reel/1744298170606596"
+    }
+  },
+  {
+    "id": "insikak-1-6",
+    "video": "MLOo5Q7gh9w",
+    "baslik": "Ey insan! Sonunda Rabbine varacaksın | İnşikak 1-6",
+    "gizlilik": "public",
+    "tarih": "2026-12-09T11:32:20+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7717265598350247944",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18090655604517819",
+      "link": "https://www.instagram.com/reel/Dguevx1gUfI/"
+    },
+    "facebook": {
+      "id": "1177655894760187",
+      "link": "https://www.facebook.com/reel/1177655894760187"
+    }
+  },
+  {
+    "id": "muminun-116-118",
+    "video": "lxzydRTLBMk",
+    "baslik": "Rabbim, bağışla ve merhamet et! | Mü'minun 116-118",
+    "gizlilik": "public",
+    "tarih": "2026-12-09T17:23:27+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7717355613206988806",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18658506955055348",
+      "link": "https://www.instagram.com/reel/DgvG95zhjpE/"
+    },
+    "facebook": {
+      "id": "1693304482233979",
+      "link": "https://www.facebook.com/reel/1693304482233979"
+    }
+  },
+  {
+    "id": "cuma-1-2",
+    "video": "5S27F9mmF2k",
+    "baslik": "Göklerde ve yerde olanların hepsi Allah'ı tesbih eder | Cuma 1-2",
+    "gizlilik": "public",
+    "tarih": "2026-12-10T07:09:47+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7717568782759315464",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18126134698737767",
+      "link": "https://www.instagram.com/reel/DgwliBUP5rV/"
+    },
+    "facebook": {
+      "id": "1176329538218317",
+      "link": "https://www.facebook.com/reel/1176329538218317"
+    }
+  },
+  {
+    "id": "infitar-1-5",
+    "video": "jKu19v883Xs",
+    "baslik": "Gök çatladığı vakit | İnfitar 1-5",
+    "gizlilik": "public",
+    "tarih": "2026-12-10T18:22:04+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7717742030025443336",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18420764113080162",
+      "link": "https://www.instagram.com/reel/Dgxybxku39x/"
+    },
+    "facebook": {
+      "id": "1484528190472869",
+      "link": "https://www.facebook.com/reel/1484528190472869"
+    }
+  },
+  {
+    "id": "kiyamet-1-4",
+    "video": "LRNwX72Co2Y",
+    "baslik": "Parmak uçlarını bile eski haline getirmeye gücümüz yeter | Kıyame 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-11T09:46:59+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7717980293583554581",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18122645497785691",
+      "link": "https://www.instagram.com/reel/DgzcRVaBBT8/"
+    },
+    "facebook": {
+      "id": "1168511939477702",
+      "link": "https://www.facebook.com/reel/1168511939477702"
+    }
+  },
+  {
+    "id": "muzzemmil-1-5",
+    "video": "ZzBXs1KerCo",
+    "baslik": "Ağır ağır Kur'an oku | Müzzemmil 1-5",
+    "gizlilik": "public",
+    "tarih": "2026-12-11T20:08:22+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7718140527112062997",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18237018613326270",
+      "link": "https://www.instagram.com/reel/Dg0jXpoJakC/"
+    },
+    "facebook": {
+      "id": "2217705402285680",
+      "link": "https://www.facebook.com/reel/2217705402285680"
+    }
+  },
+  {
+    "id": "muddessir-1-7",
+    "video": "Jgq-8GF-zPU",
+    "baslik": "Kalk, sadece Rabbini yücelt | Müddessir 1-7",
+    "gizlilik": "public",
+    "tarih": "2026-12-12T18:56:26+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7718492737678592007",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18006533501863285",
+      "link": "https://www.instagram.com/reel/Dg2_7W8BWfu/"
+    },
+    "facebook": {
+      "id": "1919724286130042",
+      "link": "https://www.facebook.com/reel/1919724286130042"
+    }
+  },
+  {
+    "id": "leyl-1-7",
+    "video": "74iGeMhA2Lk",
+    "baslik": "Biz onu en kolay yola muvaffak kılacağız | Leyl 1-7",
+    "gizlilik": "public",
+    "tarih": "2026-12-12T19:44:44+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7718505406561028114",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17998829370064564",
+      "link": "https://www.instagram.com/reel/Dg3Fc_Thjjv/"
+    },
+    "facebook": {
+      "id": "1146310301362273",
+      "link": "https://www.facebook.com/reel/1146310301362273"
+    }
+  },
+  {
+    "id": "tarik-1-4",
+    "video": "ZSgaNxRPBww",
+    "baslik": "Karanlığı delen yıldız | Tarık 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-13T08:13:07+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7718698222608435208",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18101081732140838",
+      "link": "https://www.instagram.com/reel/Dg4bFKhMMvb/"
+    },
+    "facebook": {
+      "id": "1700228354962909",
+      "link": "https://www.facebook.com/reel/1700228354962909"
     }
   }
 ]
