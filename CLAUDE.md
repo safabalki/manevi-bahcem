@@ -213,7 +213,7 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   → muhtemel kısıtlama, Studio kontrolü yeniden istendi. Instagram: Kehf 110 da işlenemedi (2 deneme); Duhâ, Bakara 1-4,
   Tekvîr, Kalem'in hatası yeniden denenmemiş görünüyor (kayıtta `deneme` yok). Facebook/TikTok hata yok. Geçmiş
   paylaşımı çalışıyor ama seyrek (Furkan 1-2, Bakara 155-157, Nahl 97). Kuyruk sırası korunuyor; **kuyrukta 6 ayet**
-  (~2-3 gün) → Esmâü'l-Hüsnâ + bilinen sure başlarından 18 aday önerildi (süreler ölçüldü, onay bekliyor): A'râf 180
+  (~2-3 gün) → Esmâü'l-Hüsnâ + bilinen sure başlarından 17 aday önerildi (süreler ölçüldü, onay bekliyor): A'râf 180
   (21 sn), Tâhâ 8 (10), Bakara 163 (12), Âl-i İmrân 18 (23), Şûrâ 11 (25), Mü'min 1-3 (27), Hadîd 4 (34), Bürûc 12-16
   (29), En'âm 103 (10), Zümer 62-63 (29), Furkan 58 (13), Teğâbün 1 (15), Ra'd 9 (8), Bakara 284 (31), Beled 1-4 (20),
   Fecr 1-5 (13), Mutaffifîn 1-6 (42). Elenen: İsra 110-111 (47 sn), Hac 62 (meal parantezle başlıyor).
