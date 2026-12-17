@@ -569,6 +569,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7704017069038209032",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 1
+    },
+    "facebook": {
+      "id": "3178323725706470",
+      "link": "https://www.facebook.com/reel/3178323725706470",
+      "gecmis": true,
+      "tarih": "2026-12-17"
     }
   },
   {
