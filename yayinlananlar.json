@@ -391,6 +391,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702466217114142741",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18129991702936030",
+      "link": "https://www.instagram.com/reel/DhOOks-NjRZ/",
+      "gecmis": true,
+      "tarih": "2026-12-21"
+    },
+    "facebook": {
+      "id": "1715188513650092",
+      "link": "https://www.facebook.com/reel/1715188513650092",
+      "gecmis": true,
+      "tarih": "2026-12-21"
     }
   },
   {
@@ -424,6 +436,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702703821620987956",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram durum: (#4) Application request limit reached (kod 4/None)",
+      "gecmis": true,
+      "deneme": 1
+    },
+    "facebook": {
+      "id": "3068447973487994",
+      "link": "https://www.facebook.com/reel/3068447973487994",
+      "gecmis": true,
+      "tarih": "2026-12-21"
     }
   },
   {
