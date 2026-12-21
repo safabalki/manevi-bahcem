@@ -127,6 +127,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7700863561094514689",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18107530388543395",
+      "link": "https://www.instagram.com/reel/DhBNLX8BctD/",
+      "gecmis": true,
+      "tarih": "2026-12-16"
+    },
+    "facebook": {
+      "id": "1499153988849158",
+      "link": "https://www.facebook.com/reel/1499153988849158",
+      "gecmis": true,
+      "tarih": "2026-12-16"
     }
   },
   {
@@ -456,6 +468,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703221304916494356",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17915540889309795",
+      "link": "https://www.instagram.com/reel/DhLjraNwOtO/",
+      "gecmis": true,
+      "tarih": "2026-12-20"
+    },
+    "facebook": {
+      "id": "1152452121113639",
+      "link": "https://www.facebook.com/reel/1152452121113639",
+      "gecmis": true,
+      "tarih": "2026-12-20"
     }
   },
   {
@@ -467,6 +491,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703274061392201748",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17886525984651866",
+      "link": "https://www.instagram.com/reel/DhGLW5mRpin/",
+      "gecmis": true,
+      "tarih": "2026-12-18"
+    },
+    "facebook": {
+      "id": "1811880073214789",
+      "link": "https://www.facebook.com/reel/1811880073214789",
+      "gecmis": true,
+      "tarih": "2026-12-18"
     }
   },
   {
@@ -489,6 +525,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703604715078273042",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18206050012377194",
+      "link": "https://www.instagram.com/reel/DhI5dulqHX6/",
+      "gecmis": true,
+      "tarih": "2026-12-19"
+    },
+    "facebook": {
+      "id": "1746077223694421",
+      "link": "https://www.facebook.com/reel/1746077223694421",
+      "gecmis": true,
+      "tarih": "2026-12-19"
     }
   },
   {
@@ -534,6 +582,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703963699522865172",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17946684192101768",
+      "link": "https://www.instagram.com/reel/DhBNc2ThRaX/",
+      "gecmis": true,
+      "tarih": "2026-12-16"
+    },
+    "facebook": {
+      "id": "1866519871266870",
+      "link": "https://www.facebook.com/reel/1866519871266870",
+      "gecmis": true,
+      "tarih": "2026-12-16"
     }
   },
   {
@@ -545,6 +605,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7704017069038209032",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18028153289717811",
+      "link": "https://www.instagram.com/reel/DhD05dTgWpo/",
+      "gecmis": true,
+      "tarih": "2026-12-17"
+    },
+    "facebook": {
+      "id": "3178323725706470",
+      "link": "https://www.facebook.com/reel/3178323725706470",
+      "gecmis": true,
+      "tarih": "2026-12-17"
     }
   },
   {
@@ -556,6 +628,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7704242869971748871",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18244456687316986",
+      "link": "https://www.instagram.com/reel/DhLjcOusUdN/",
+      "gecmis": true,
+      "tarih": "2026-12-20"
+    },
+    "facebook": {
+      "id": "1171359715485938",
+      "link": "https://www.facebook.com/reel/1171359715485938",
+      "gecmis": true,
+      "tarih": "2026-12-20"
     }
   },
   {
@@ -567,6 +651,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7704377938783078406",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18103383230460345",
+      "link": "https://www.instagram.com/reel/DhI5uz4gV6t/",
+      "gecmis": true,
+      "tarih": "2026-12-19"
+    },
+    "facebook": {
+      "id": "2387507268707032",
+      "link": "https://www.facebook.com/reel/2387507268707032",
+      "gecmis": true,
+      "tarih": "2026-12-19"
     }
   },
   {
@@ -655,6 +751,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7705698491146848263",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18123545428978488",
+      "link": "https://www.instagram.com/reel/DhGLJ-Xxv00/",
+      "gecmis": true,
+      "tarih": "2026-12-18"
+    },
+    "facebook": {
+      "id": "1733749104940423",
+      "link": "https://www.facebook.com/reel/1733749104940423",
+      "gecmis": true,
+      "tarih": "2026-12-18"
     }
   },
   {
@@ -1507,7 +1615,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
     },
     "facebook": {
       "id": "1137264582416850",
@@ -2222,6 +2332,311 @@
     "facebook": {
       "id": "1216061520987440",
       "link": "https://www.facebook.com/reel/1216061520987440"
+    }
+  },
+  {
+    "id": "araf-180",
+    "video": "I-Qnaih9gAk",
+    "baslik": "En güzel isimler Allah'ındır | A'raf 180",
+    "gizlilik": "public",
+    "tarih": "2026-12-15T12:43:42+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7719510264500111367",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18124542332056021",
+      "link": "https://www.instagram.com/reel/Dg-Dq1LMPKU/"
+    },
+    "facebook": {
+      "id": "1790812132002357",
+      "link": "https://www.facebook.com/reel/1790812132002357"
+    }
+  },
+  {
+    "id": "beled-1-4",
+    "video": "QZdoimtVMic",
+    "baslik": "Beled Suresi'nin başı: Andolsun bu beldeye | Beled 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-16T06:37:01+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7719786757276911623",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18117659243134060",
+      "link": "https://www.instagram.com/reel/Dg_-e6XBe2f/"
+    },
+    "facebook": {
+      "id": "3032893333739787",
+      "link": "https://www.facebook.com/reel/3032893333739787"
+    }
+  },
+  {
+    "id": "taha-8",
+    "video": "MLcTdbzVDuU",
+    "baslik": "En güzel isimler O'nundur | Taha 8",
+    "gizlilik": "public",
+    "tarih": "2026-12-16T14:52:14+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7719914500975183873",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18031469513946370",
+      "link": "https://www.instagram.com/reel/DhA3KNWJO3-/"
+    },
+    "facebook": {
+      "id": "1193234510027746",
+      "link": "https://www.facebook.com/reel/1193234510027746"
+    }
+  },
+  {
+    "id": "sura-11",
+    "video": "IlWq1YZ0bFU",
+    "baslik": "O'nun benzeri olan hiçbir şey yoktur | Şura 11",
+    "gizlilik": "public",
+    "tarih": "2026-12-16T18:01:05+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7719963292416182292",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18138836524796033",
+      "link": "https://www.instagram.com/reel/DhBMyTvynVN/"
+    },
+    "facebook": {
+      "id": "1755848132624540",
+      "link": "https://www.facebook.com/reel/1755848132624540"
+    }
+  },
+  {
+    "id": "fecr-1-5",
+    "video": "pwrxhOh68n8",
+    "baslik": "Fecr Suresi'nin başı: Andolsun fecre | Fecr 1-5",
+    "gizlilik": "public",
+    "tarih": "2026-12-17T05:57:26+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720144618708420616",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18121083530091588",
+      "link": "https://www.instagram.com/reel/DhCev2ZiBwy/"
+    },
+    "facebook": {
+      "id": "1730068135388595",
+      "link": "https://www.facebook.com/reel/1730068135388595"
+    }
+  },
+  {
+    "id": "mumin-1-3",
+    "video": "7FkSrBt_OGE",
+    "baslik": "Günah bağışlayıcı, tevbe kabul edici | Mü'min 1-3",
+    "gizlilik": "public",
+    "tarih": "2026-12-17T10:33:19+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720218973890938887",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17898985728654249",
+      "link": "https://www.instagram.com/reel/DhC-YWksOKf/"
+    },
+    "facebook": {
+      "id": "1209081795115504",
+      "link": "https://www.facebook.com/reel/1209081795115504"
+    }
+  },
+  {
+    "id": "bakara-163",
+    "video": "RNFQs2UkqCc",
+    "baslik": "O Rahmân ve Rahîm'dir | Bakara 163",
+    "gizlilik": "public",
+    "tarih": "2026-12-17T16:56:24+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720317643638605876",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17873752218662124",
+      "link": "https://www.instagram.com/reel/DhDqKi6AzwK/"
+    },
+    "facebook": {
+      "id": "1216463497721903",
+      "link": "https://www.facebook.com/reel/1216463497721903"
+    }
+  },
+  {
+    "id": "buruc-12-16",
+    "video": "VuvPQB3ccz4",
+    "baslik": "O çok bağışlayandır, çok sevendir | Büruc 12-16",
+    "gizlilik": "public",
+    "tarih": "2026-12-18T09:42:43+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720576749075105810",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18086746085356392",
+      "link": "https://www.instagram.com/reel/DhFdVhMocQI/"
+    },
+    "facebook": {
+      "id": "1921165922658984",
+      "link": "https://www.facebook.com/reel/1921165922658984"
+    }
+  },
+  {
+    "id": "mutaffifin-1-6",
+    "video": "VNysFXpkM7s",
+    "baslik": "Eksik ölçüp tartanların vay haline! | Mutaffifin 1-6",
+    "gizlilik": "public",
+    "tarih": "2026-12-18T10:05:09+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720582872889034758",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17896193805457920",
+      "link": "https://www.instagram.com/reel/DhFf6nsqQUN/"
+    },
+    "facebook": {
+      "id": "1719416676244272",
+      "link": "https://www.facebook.com/reel/1719416676244272"
+    }
+  },
+  {
+    "id": "aliimran-18",
+    "video": "MxB5g4nIAW8",
+    "baslik": "Başka tanrı yok, ancak O vardır | Al-i İmran 18",
+    "gizlilik": "public",
+    "tarih": "2026-12-18T16:18:33+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720679025460086836",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18142211501507833",
+      "link": "https://www.instagram.com/reel/DhGKqsuvvpg/"
+    },
+    "facebook": {
+      "id": "3643383149159750",
+      "link": "https://www.facebook.com/reel/3643383149159750"
+    }
+  },
+  {
+    "id": "hadid-4",
+    "video": "CVF4fCPQ_To",
+    "baslik": "Nerede olsanız O sizinle beraberdir | Hadid 4",
+    "gizlilik": "public",
+    "tarih": "2026-12-19T06:18:37+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720894729575581714",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
+    },
+    "facebook": {
+      "id": "1193297576551830",
+      "link": "https://www.facebook.com/reel/1193297576551830"
+    }
+  },
+  {
+    "id": "enam-103",
+    "video": "WA7ZEBD8uiE",
+    "baslik": "Gözler O'nu göremez, O bütün gözleri görür | En'am 103",
+    "gizlilik": "public",
+    "tarih": "2026-12-19T12:32:10+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720991858373003271",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18139638895663506",
+      "link": "https://www.instagram.com/reel/DhIViBCTrfZ/"
+    },
+    "facebook": {
+      "id": "1182322634161102",
+      "link": "https://www.facebook.com/reel/1182322634161102"
+    }
+  },
+  {
+    "id": "zumer-62-63",
+    "video": "ZSEAx6mMLBU",
+    "baslik": "Allah her şeyin yaratıcısıdır | Zümer 62-63",
+    "gizlilik": "public",
+    "tarih": "2026-12-19T17:42:10+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721071649471039489",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18139646452705656",
+      "link": "https://www.instagram.com/reel/DhI5A8gzZTE/"
+    },
+    "facebook": {
+      "id": "4534449786865947",
+      "link": "https://www.facebook.com/reel/4534449786865947"
+    }
+  },
+  {
+    "id": "tegabun-1",
+    "video": "MEzSkyfHgXg",
+    "baslik": "Mülk O'nundur, hamd O'nadır | Teğabün 1",
+    "gizlilik": "public",
+    "tarih": "2026-12-20T06:26:25+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721268342136326150",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17980444752175725",
+      "link": "https://www.instagram.com/reel/DhKQddoKQ1G/"
+    },
+    "facebook": {
+      "id": "1845434973327743",
+      "link": "https://www.facebook.com/reel/1845434973327743"
+    }
+  },
+  {
+    "id": "bakara-284",
+    "video": "q6egaqOSr7k",
+    "baslik": "Göklerde ne var, yerde ne varsa Allah'ındır | Bakara 284",
+    "gizlilik": "public",
+    "tarih": "2026-12-20T13:25:21+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721376476544665618",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18123057044004314",
+      "link": "https://www.instagram.com/reel/DhLAZ-lgnAb/"
+    },
+    "facebook": {
+      "id": "3147646698922098",
+      "link": "https://www.facebook.com/reel/3147646698922098"
+    }
+  },
+  {
+    "id": "raad-9",
+    "video": "S8cr4w0WuiY",
+    "baslik": "Görünmeyeni de görüneni de bilir | Ra'd 9",
+    "gizlilik": "public",
+    "tarih": "2026-12-20T18:27:53+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721454158775306247",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18119794769273388",
+      "link": "https://www.instagram.com/reel/DhLjCTpR_CN/"
+    },
+    "facebook": {
+      "id": "1693707492403172",
+      "link": "https://www.facebook.com/reel/1693707492403172"
     }
   }
 ]
