@@ -220,4 +220,16 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
 - **2026-12-14:** Kullanıcı 17 adayın hepsini onayladı → kuyruğa eklendi (Esmâ ayetleri arasına Beled 1-4, Fecr 1-5,
   Mutaffifîn 1-6 serpiştirildi; klipler temaya göre en az kullanılandan). Eski 4 (Hicr 97-99, Teğâbün 11, Rûm 21,
   Mü'min 44) yine sonda. Kuyrukta 21 ayet (~8 gün).
+- **2026-12-21 haftalık analiz** (rapor/2026-12-20.md): YouTube 327 → **380 abone** (+53, en iyi hafta), kanal 66.697 →
+  **79.659** izlenme (+13 bin), 139 video, medyan 572 (önceki 510). Instagram 114 → **186 takipçi** (+72); Facebook
+  2.331 → **2.471**. Esmâ serisi YouTube'da çok iyi başladı: A'râf 180 1.027, Mü'min 1-3 1.023 (3 gün), Bürûc 12-16 1.023
+  (2 gün), Fecr 1-5 1.009, Mutaffifîn 948, Bakara 163 946, Hadîd 4 915 (1,4 gün), Zümer 62-63 865 ve En'âm 103 837 (1 gün).
+  Instagram'da dua ayetleri tuttu: **Hz. Eyyub'un duası 1.137 beğeni** (geçmiş paylaşımı), İnsan 1-3 599, Bürûc 581.
+  Tema: iman/zikir/tefekkür/umut önde; tevekkül, aile, koruma en zayıf. Dilim: öğle ort. 680, akşam 548, sabah 479.
+  **Anormal düşük:** Şûrâ 11 (4 izlenme / 3,9 gün), Âl-i İmrân 18 (14 / 2 gün), Tâhâ 8 (197 / 4 gün), Fecr 27-30 hâlâ 27
+  → Studio'da kısıtlama kontrolü istendi. Instagram'da yalnızca Hadîd 4 işlenemedi; Facebook/TikTok hatasız. Geçmiş
+  paylaşımı günde ~2 video düzenli (Ra'd 28, Enbiya 87, 83-84, Furkan 63, Hucurât 13, Bakara 201, İbrahim 40-41, Mülk
+  1-2, A'râf 23). Kuyruk sırası korunuyor; **kuyrukta 5 ayet** → 18 yeni aday önerildi (Esmâ/tefekkür + sure başları,
+  süreler ölçüldü, onay bekliyor). Elenen: Tahrîm 8 (74 sn), Rûm 1-5 (56 sn), Tûr 1-8 (mealde tekrar eden satır), Kâf
+  1-2 (meal yarım), Mülk 14 / Zâriyât 58 (çok kısa), İbrahim 34 (Nahl 18 ile aynı anlam).
 - [ ] Sonra: Günün Hadisi serisi
