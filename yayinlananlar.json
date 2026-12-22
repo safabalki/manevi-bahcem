@@ -438,9 +438,9 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram durum: (#4) Application request limit reached (kod 4/None)",
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
       "gecmis": true,
-      "deneme": 1
+      "deneme": 2
     },
     "facebook": {
       "id": "3068447973487994",
@@ -2711,7 +2711,10 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "id": "18121201241593045",
+      "link": "https://www.instagram.com/reel/DhQhro1gpCD/",
+      "gecmis": true,
+      "tarih": "2026-12-22"
     },
     "facebook": {
       "id": "1173302205617674",
