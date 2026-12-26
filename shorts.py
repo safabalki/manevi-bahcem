@@ -242,7 +242,11 @@ def video_uret(kayit):
     if kayit.get("kanca"):
         # Kanca yalnızca ilk saniyelerde: izleyiciyi durdurur, sonra ekranı ayete bırakır.
         png = is_klasoru / "kanca.png"
-        html_resim("kanca.html", {"kanca": kayit["kanca"], "altin": tema["altin"]}, png, 1080, 1920)
+        # Yazılı besmele: metin Fatiha 1:1'in api.quran.com kelimelerinden gelir (elle yazılmaz). Tevbe başında
+        # besmele okunmaz; Fatiha'nın ilk ayeti zaten besmeledir.
+        besmele = "" if (sure == 9 and bas == 1) or (sure == 1 and bas == 1) else " ".join(ayet_getir(1, 1)[0])
+        html_resim("kanca.html", {"kanca": kayit["kanca"], "altin": tema["altin"], "besmele": besmele},
+                   png, 1080, 1920)
         girdiler += ["-loop", "1", "-t", f"{KANCA_SN + 0.1:.3f}", "-i", str(png)]
         f.append(f"[{z}:v]format=rgba,fade=t=out:st={KANCA_SN - 0.5:.3f}:d=0.5:alpha=1[kanca]")
         f.append("[v0][kanca]overlay=eof_action=pass[v0k]")

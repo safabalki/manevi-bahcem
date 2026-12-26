@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <style>
+  @font-face { font-family: "Amiri Quran"; src: url("/*FONTS*/AmiriQuran-Regular.ttf"); }
   @font-face { font-family: "Montserrat"; src: url("/*FONTS*/Montserrat.ttf"); font-weight: 100 900; }
   html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
   .kanca {
@@ -11,14 +12,22 @@
     background: rgba(0,0,0,.42); border: 2px solid var(--altin); border-radius: 22px;
     padding: 16px 30px; box-sizing: border-box;
   }
+  /* Yazılı besmele (2026-12-26 kullanıcı kararı): ses eklenmez, yalnızca kancayla birlikte ilk saniyelerde görünür. */
+  .besmele {
+    position: absolute; top: 232px; left: 90px; right: 150px; text-align: center; direction: rtl;
+    font: 46px/1.5 "Amiri Quran"; color: var(--altin); text-shadow: 0 3px 16px rgba(0,0,0,.8);
+  }
+  body.besmeleli .kanca { top: 322px; }
 </style>
 </head>
 <body>
+<div class="besmele" id="besmele"></div>
 <div class="kanca" id="kanca"></div>
 <script>
   const D = /*DATA*/;
   document.documentElement.style.setProperty('--altin', D.altin);
   document.getElementById('kanca').textContent = D.kanca;
+  if (D.besmele) { document.getElementById('besmele').textContent = D.besmele; document.body.className = 'besmeleli'; }
 </script>
 </body>
 </html>
