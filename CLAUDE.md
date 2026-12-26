@@ -235,4 +235,9 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
 - **2026-12-26:** Kuyruk 22 Aralık'ta bitmişti (4 gün yayın yok; sesli asistan yanlışlıkla "eklendi" demişti). Kullanıcı
   21 Aralık'taki **18 adayı onayladı** → kuyrukta (sure başları ile Esmâ/tefekkür dönüşümlü). Açık soru: kullanıcı
   izleyici isteğiyle besmele sordu; seçenekler (yazılı besmele / sure başlarında sesli besmele / ikisi) sunuldu, karar bekleniyor.
+- **2026-12-26/27:** Besmele: kullanıcı **yazılı besmele**yi (ses yok, kancayla ilk 3 sn) seçti; örnek gönderildi, dalda hazır,
+  yayına alma onayı bekleniyor. Kullanıcı insanları sünnet namazlara teşvik eden hadis videosu istedi → `hadis_hikaye.py`
+  (sahneli, kelime kelime açılan yeni görünüm; `templates/hadis-hikaye.html`, `hadis_kareler.js` playwright ister), örnek
+  `ogle-sunneti` (HadeethEnc 11249 + 11251, ikisi de sahih). Yayına bağlı değil, onay bekliyor. Klip **34260**'ın alt köşesinde
+  uzakta iki kişi var → yeni ayetlere verme (4 yayınlanmış ayette kullanılmıştı).
 - [ ] Sonra: Günün Hadisi serisi
