@@ -356,6 +356,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702123482595051541",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
+    },
+    "facebook": {
+      "id": "2260373528234286",
+      "link": "https://www.facebook.com/reel/2260373528234286",
+      "gecmis": true,
+      "tarih": "2026-12-23"
     }
   },
   {
@@ -391,6 +402,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702466217114142741",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18129991702936030",
+      "link": "https://www.instagram.com/reel/DhOOks-NjRZ/",
+      "gecmis": true,
+      "tarih": "2026-12-21"
+    },
+    "facebook": {
+      "id": "1715188513650092",
+      "link": "https://www.facebook.com/reel/1715188513650092",
+      "gecmis": true,
+      "tarih": "2026-12-21"
     }
   },
   {
@@ -424,6 +447,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702703821620987956",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 2
+    },
+    "facebook": {
+      "id": "3068447973487994",
+      "link": "https://www.facebook.com/reel/3068447973487994",
+      "gecmis": true,
+      "tarih": "2026-12-21"
     }
   },
   {
@@ -435,6 +469,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702809838484670465",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18498230611115130",
+      "link": "https://www.instagram.com/reel/Dha0AUsobZG/",
+      "gecmis": true,
+      "tarih": "2026-12-26"
+    },
+    "facebook": {
+      "id": "1154177044106752",
+      "link": "https://www.facebook.com/reel/1154177044106752",
+      "gecmis": true,
+      "tarih": "2026-12-26"
     }
   },
   {
@@ -446,6 +492,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7702889904737290248",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18067113677537662",
+      "link": "https://www.instagram.com/reel/DhV47KLzCJV/",
+      "gecmis": true,
+      "tarih": "2026-12-24"
+    },
+    "facebook": {
+      "id": "1182027754230759",
+      "link": "https://www.facebook.com/reel/1182027754230759",
+      "gecmis": true,
+      "tarih": "2026-12-24"
     }
   },
   {
@@ -457,6 +515,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703103597793642504",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18124946279000804",
+      "link": "https://www.instagram.com/reel/DhYlFNqM-sQ/",
+      "gecmis": true,
+      "tarih": "2026-12-25"
+    },
+    "facebook": {
+      "id": "2046517086265009",
+      "link": "https://www.facebook.com/reel/2046517086265009",
+      "gecmis": true,
+      "tarih": "2026-12-25"
     }
   },
   {
@@ -548,6 +618,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7703645462783576072",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18176082241464104",
+      "link": "https://www.instagram.com/reel/DhYk6n0MdD7/",
+      "gecmis": true,
+      "tarih": "2026-12-25"
+    },
+    "facebook": {
+      "id": "1174892178231097",
+      "link": "https://www.facebook.com/reel/1174892178231097",
+      "gecmis": true,
+      "tarih": "2026-12-25"
     }
   },
   {
@@ -729,6 +811,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7705468129677363208",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17974053096247261",
+      "link": "https://www.instagram.com/reel/DhazxCkoBn0/",
+      "gecmis": true,
+      "tarih": "2026-12-26"
+    },
+    "facebook": {
+      "id": "30285786027680672",
+      "link": "https://www.facebook.com/reel/30285786027680672",
+      "gecmis": true,
+      "tarih": "2026-12-26"
     }
   },
   {
@@ -740,6 +834,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7705535910166775814",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17927308371537090",
+      "link": "https://www.instagram.com/reel/DhV4uc7z8Fo/",
+      "gecmis": true,
+      "tarih": "2026-12-24"
+    },
+    "facebook": {
+      "id": "1712474220415278",
+      "link": "https://www.facebook.com/reel/1712474220415278",
+      "gecmis": true,
+      "tarih": "2026-12-24"
     }
   },
   {
@@ -2637,6 +2743,103 @@
     "facebook": {
       "id": "1693707492403172",
       "link": "https://www.facebook.com/reel/1693707492403172"
+    }
+  },
+  {
+    "id": "furkan-58",
+    "video": "O6rA_IXm6Dw",
+    "baslik": "Ölümsüz ve daima diri olan Allah'a dayan | Furkan 58",
+    "gizlilik": "public",
+    "tarih": "2026-12-21T09:00:11+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721679490338834433",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17962279611300699",
+      "link": "https://www.instagram.com/reel/DhNG2H_BerV/"
+    },
+    "facebook": {
+      "id": "30069235086028214",
+      "link": "https://www.facebook.com/reel/30069235086028214"
+    }
+  },
+  {
+    "id": "hicr-97-99",
+    "video": "ZCapYi4auiM",
+    "baslik": "Rabbini hamd ile tesbih et | Hicr 97-99",
+    "gizlilik": "public",
+    "tarih": "2026-12-21T11:13:22+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721713622422128641",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18125365022008666",
+      "link": "https://www.instagram.com/reel/DhNWEzCA9QQ/"
+    },
+    "facebook": {
+      "id": "1722075499571393",
+      "link": "https://www.facebook.com/reel/1722075499571393"
+    }
+  },
+  {
+    "id": "tegabun-11",
+    "video": "gvyMU53dIKQ",
+    "baslik": "Allah'ın izni olmadan hiçbir musibet gelmez | Teğabün 11",
+    "gizlilik": "public",
+    "tarih": "2026-12-21T19:03:07+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7721834773018216456",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18121201241593045",
+      "link": "https://www.instagram.com/reel/DhQhro1gpCD/",
+      "gecmis": true,
+      "tarih": "2026-12-22"
+    },
+    "facebook": {
+      "id": "1173302205617674",
+      "link": "https://www.facebook.com/reel/1173302205617674"
+    }
+  },
+  {
+    "id": "rum-21",
+    "video": "9a-v0lY3T_0",
+    "baslik": "Aranıza sevgi ve merhamet koydu | Rum 21",
+    "gizlilik": "public",
+    "tarih": "2026-12-22T09:00:39+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7722050665568045062",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17960389641318450",
+      "link": "https://www.instagram.com/reel/DhPrtt7vkgR/"
+    },
+    "facebook": {
+      "id": "1075887242210251",
+      "link": "https://www.facebook.com/reel/1075887242210251"
+    }
+  },
+  {
+    "id": "mumin-44",
+    "video": "JbDcjETxSdU",
+    "baslik": "Ben işimi Allah'a havale ediyorum | Mü'min 44",
+    "gizlilik": "public",
+    "tarih": "2026-12-22T10:47:36+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7722077915831977992",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18120349160036757",
+      "link": "https://www.instagram.com/reel/DhP373iAG1q/"
+    },
+    "facebook": {
+      "id": "1170698945920794",
+      "link": "https://www.facebook.com/reel/1170698945920794"
     }
   }
 ]
