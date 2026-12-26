@@ -1478,5 +1478,185 @@
     "kanca": "İçin daraldığında",
     "tema": "tevekkül",
     "arkaplan": 284568
+  },
+  {
+    "id": "bakara-115",
+    "sure": 2,
+    "bas": 115,
+    "son": 115,
+    "baslik": "Doğu da Allah'ın, batı da Allah'ındır",
+    "kanca": "Nereye dönersen dön",
+    "tema": "iman",
+    "arkaplan": 382583
+  },
+  {
+    "id": "necm-1-4",
+    "sure": 53,
+    "bas": 1,
+    "son": 4,
+    "baslik": "İnmekte olan yıldıza andolsun",
+    "kanca": "Necm Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 190332
+  },
+  {
+    "id": "hud-6",
+    "sure": 11,
+    "bas": 6,
+    "son": 6,
+    "baslik": "Rızkı Allah'a ait olmayan hiçbir canlı yoktur",
+    "kanca": "Rızık kaygısı çekene",
+    "tema": "umut",
+    "arkaplan": 153821
+  },
+  {
+    "id": "isra-44",
+    "sure": 17,
+    "bas": 44,
+    "son": 44,
+    "baslik": "Yedi gök ve yer Allah'ı tesbih eder",
+    "kanca": "Her şey O'nu tesbih ediyor",
+    "tema": "zikir",
+    "arkaplan": 203872
+  },
+  {
+    "id": "kamer-1-2",
+    "sure": 54,
+    "bas": 1,
+    "son": 2,
+    "baslik": "Kıyamet saati yaklaştı",
+    "kanca": "Kamer Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 311442
+  },
+  {
+    "id": "lokman-27",
+    "sure": 31,
+    "bas": 27,
+    "son": 27,
+    "baslik": "Ağaçlar kalem, deniz mürekkep olsa",
+    "kanca": "Allah'ın kelimeleri tükenmez",
+    "tema": "tefekkür",
+    "arkaplan": 148495
+  },
+  {
+    "id": "sura-19",
+    "sure": 42,
+    "bas": 19,
+    "son": 19,
+    "baslik": "Allah kullarına çok lütufkârdır",
+    "kanca": "Latîf: çok lütufkâr olan",
+    "tema": "umut",
+    "arkaplan": 22555
+  },
+  {
+    "id": "secde-1-3",
+    "sure": 32,
+    "bas": 1,
+    "son": 3,
+    "baslik": "Bu kitabın indirilişi âlemlerin Rabbi tarafındandır",
+    "kanca": "Secde Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 95188
+  },
+  {
+    "id": "yasin-38-40",
+    "sure": 36,
+    "bas": 38,
+    "son": 40,
+    "baslik": "Güneş kendi yolunda akıp gidiyor",
+    "kanca": "Gökteki düzene bak",
+    "tema": "tefekkür",
+    "arkaplan": 148593
+  },
+  {
+    "id": "gafir-65",
+    "sure": 40,
+    "bas": 65,
+    "son": 65,
+    "baslik": "Daimî bir hayat sahibi ancak O'dur",
+    "kanca": "Hayy olan Rab",
+    "tema": "iman",
+    "arkaplan": 25780
+  },
+  {
+    "id": "casiye-1-3",
+    "sure": 45,
+    "bas": 1,
+    "son": 3,
+    "baslik": "Göklerde ve yerde müminler için âyetler vardır",
+    "kanca": "Câsiye Suresi'nin başı",
+    "tema": "tefekkür",
+    "arkaplan": 227318
+  },
+  {
+    "id": "nahl-18",
+    "sure": 16,
+    "bas": 18,
+    "son": 18,
+    "baslik": "Allah'ın nimetlerini sayamazsınız",
+    "kanca": "Saymaya kalksan sayamazsın",
+    "tema": "şükür",
+    "arkaplan": 74888
+  },
+  {
+    "id": "saff-1-3",
+    "sure": 61,
+    "bas": 1,
+    "son": 3,
+    "baslik": "Yapmayacağınız şeyi niçin söylüyorsunuz?",
+    "kanca": "Sözle amel bir olsun",
+    "tema": "ahlak",
+    "arkaplan": 146586
+  },
+  {
+    "id": "fatir-1",
+    "sure": 35,
+    "bas": 1,
+    "son": 1,
+    "baslik": "Hamd, gökleri ve yeri yaratan Allah'a",
+    "kanca": "Fâtır Suresi'nin ilk ayeti",
+    "tema": "zikir",
+    "arkaplan": 28417
+  },
+  {
+    "id": "kehf-109",
+    "sure": 18,
+    "bas": 109,
+    "son": 109,
+    "baslik": "Deniz mürekkep olsa",
+    "kanca": "Rabbimin sözleri tükenmez",
+    "tema": "tefekkür",
+    "arkaplan": 321986
+  },
+  {
+    "id": "rahman-13",
+    "sure": 55,
+    "bas": 13,
+    "son": 13,
+    "baslik": "Rabbinizin hangi nimetlerini yalanlarsınız?",
+    "kanca": "Rahmân'ın tekrar eden sorusu",
+    "tema": "şükür",
+    "arkaplan": 158229
+  },
+  {
+    "id": "ankebut-1-3",
+    "sure": 29,
+    "bas": 1,
+    "son": 3,
+    "baslik": "İmtihandan geçirilmeden bırakılacaklarını mı sandılar?",
+    "kanca": "Her iman sınanır",
+    "tema": "sabır",
+    "arkaplan": 284557
+  },
+  {
+    "id": "lokman-1-5",
+    "sure": 31,
+    "bas": 1,
+    "son": 5,
+    "baslik": "Hikmetli kitabın âyetleri",
+    "kanca": "Lokman Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 116167
   }
 ]

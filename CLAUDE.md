@@ -232,4 +232,7 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   1-2, A'râf 23). Kuyruk sırası korunuyor; **kuyrukta 5 ayet** → 18 yeni aday önerildi (Esmâ/tefekkür + sure başları,
   süreler ölçüldü, onay bekliyor). Elenen: Tahrîm 8 (74 sn), Rûm 1-5 (56 sn), Tûr 1-8 (mealde tekrar eden satır), Kâf
   1-2 (meal yarım), Mülk 14 / Zâriyât 58 (çok kısa), İbrahim 34 (Nahl 18 ile aynı anlam).
+- **2026-12-26:** Kuyruk 22 Aralık'ta bitmişti (4 gün yayın yok; sesli asistan yanlışlıkla "eklendi" demişti). Kullanıcı
+  21 Aralık'taki **18 adayı onayladı** → kuyrukta (sure başları ile Esmâ/tefekkür dönüşümlü). Açık soru: kullanıcı
+  izleyici isteğiyle besmele sordu; seçenekler (yazılı besmele / sure başlarında sesli besmele / ikisi) sunuldu, karar bekleniyor.
 - [ ] Sonra: Günün Hadisi serisi
