@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Amiri Quran"; src: url("/*FONTS*/AmiriQuran-Regular.ttf"); }
+  @font-face { font-family: "Montserrat"; src: url("/*FONTS*/Montserrat.ttf"); font-weight: 100 900; }
+  @font-face { font-family: "Playfair"; src: url("/*FONTS*/PlayfairDisplay.ttf"); font-weight: 400 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  /* Shorts arayüzü üstte ~220px, altta ~480px, sağda ~150px kaplar; yazılar bu alanın dışında kalır. */
+  .golge { position: absolute; inset: 0; background:
+    radial-gradient(ellipse 85% 46% at 47% 46%, rgba(4,10,20,.72) 0%, rgba(4,10,20,.46) 60%, rgba(4,10,20,.12) 100%),
+    linear-gradient(180deg, rgba(4,10,20,.55) 0%, rgba(4,10,20,.12) 24%, rgba(4,10,20,.12) 66%, rgba(4,10,20,.7) 100%); }
+  .sahne { position: absolute; left: 80px; right: 150px; top: 250px; bottom: 500px; opacity: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 38px; }
+  .kanca { font: 800 92px/1.16 "Playfair"; color: #fff; text-shadow: 0 6px 34px rgba(0,0,0,.75); }
+  .etiket { font: 700 30px "Montserrat"; letter-spacing: .2em; color: var(--altin); }
+  .ravi { font: 500 34px/1.45 "Montserrat"; color: rgba(255,255,255,.88); text-shadow: 0 2px 14px rgba(0,0,0,.8); }
+  .arapca { font-family: "Amiri Quran"; font-size: 52px; line-height: 1.9; direction: rtl; color: var(--altin);
+    text-shadow: 0 4px 24px rgba(0,0,0,.7); }
+  .metin { font: 700 62px/1.34 "Playfair"; color: #fff; text-shadow: 0 5px 26px rgba(0,0,0,.8); }
+  .cizgi { height: 3px; width: 240px; background: linear-gradient(90deg, transparent, var(--altin), transparent); }
+  .kaynak { font: 600 28px/1.5 "Montserrat"; color: #fff; background: rgba(0,0,0,.42);
+    border: 1.5px solid var(--altin); border-radius: 18px; padding: 12px 28px; }
+  .kaynak small { display: block; font-weight: 500; font-size: 24px; color: rgba(255,255,255,.78); }
+  /* Arapçalı sahne daha uzun: punto küçülür. */
+  .yogun { gap: 26px; }
+  .yogun .ravi { font-size: 29px; }
+  .yogun .arapca { font-size: 44px; line-height: 1.8; }
+  .yogun .metin { font-size: 54px; line-height: 1.3; }
+  .k { display: inline-block; }
+  .vurgu { color: var(--altin); }
+  .kanal { font: 600 28px "Montserrat"; letter-spacing: .3em; color: rgba(255,255,255,.75); }
+</style>
+</head>
+<body><div class="golge"></div><div id="kok"></div>
+<script>
+  const D = /*DATA*/;
+  document.documentElement.style.setProperty('--altin', D.altin);
+  const kok = document.getElementById('kok');
+  const sinir = (x) => Math.max(0, Math.min(1, x));
+  const yumusak = (x) => 1 - Math.pow(1 - sinir(x), 3);
+  const parcalar = [];   // {el, bas, sure, kay}: bas = sahne başından itibaren sn
+  const sahneler = D.sahneler.map((s) => {
+    const el = document.createElement('div'); el.className = 'sahne' + (s.ogeler.some((o) => o.tur === 'arapca') ? ' yogun' : ''); kok.appendChild(el);
+    for (const o of s.ogeler) {
+      const d = document.createElement('div'); d.className = o.tur; el.appendChild(d);
+      if (o.tur === 'cizgi') { parcalar.push({ s, el: d, bas: o.bas, sure: .9, cizgi: true }); continue; }
+      if (o.kelime) {
+        // Metin değişmez: yalnızca boşluklardan bölünüp sırayla görünür; vurgu yalnızca renktir.
+        const i = o.vurgu ? o.metin.indexOf(o.vurgu) : -1;
+        const kelimeler = o.metin.split(/\s+/); let konum = 0;
+        kelimeler.forEach((w, n) => {
+          konum = o.metin.indexOf(w, konum);
+          const k = document.createElement('span'); k.className = 'k'; k.textContent = w;
+          if (i >= 0 && konum >= i - 1 && konum < i + o.vurgu.length) k.classList.add('vurgu');
+          konum += w.length;
+          d.appendChild(k); d.appendChild(document.createTextNode(' '));
+          parcalar.push({ s, el: k, bas: o.bas + n * o.adim, sure: .5, kay: 22 });
+        });
+      } else {
+        d.textContent = o.metin;
+        if (o.alt) { const a = document.createElement('small'); a.textContent = o.alt; d.appendChild(a); }
+        parcalar.push({ s, el: d, bas: o.bas, sure: .8, kay: 18 });
+      }
+    }
+    return { s, el };
+  });
+  window.tasan = () => sahneler.filter(({ el }) => el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1).length;
+  window.git = (t) => {
+    for (const { s, el } of sahneler)
+      el.style.opacity = t < s.bas || t > s.son ? 0 : 1 - (s.kal ? 0 : sinir((t - (s.son - .45)) / .45));
+    for (const p of parcalar) {
+      const x = yumusak((t - p.s.bas - p.bas) / p.sure);
+      p.el.style.opacity = x;
+      p.el.style.transform = p.cizgi ? `scaleX(${x})` : `translateY(${(1 - x) * p.kay}px)`;
+    }
+  };
+  git(0);
+</script>
+</body>
+</html>
