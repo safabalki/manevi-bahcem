@@ -239,7 +239,9 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   alındı (`shorts.py` + `templates/kanca.html`; Tevbe 1 ve Fatiha 1 hariç; Bakara 115 ve öncesi besmelesiz). Kullanıcı insanları sünnet namazlara teşvik eden hadis videosu istedi → `hadis_hikaye.py`
   (sahneli, kelime kelime açılan yeni görünüm; `templates/hadis-hikaye.html`, `hadis_kareler.js` playwright ister), örnek
   `ogle-sunneti` (HadeethEnc 11249 + 11251, ikisi de sahih). Yayına bağlı değil, onay bekliyor. Bu seride
-  ücretsiz **erkek seslendirme** isteniyor (yapay zekâ gibi durmasın): VoxCPM2 (3 ses) + Piper Cem örnekleri gönderildi, seçim
-  bekleniyor; video ses seçilince yapılacak. Klip **34260**'ın alt köşesinde
+  ücretsiz **erkek seslendirme** isteniyor (yapay zekâ gibi durmasın): kullanıcı **2-samimi** sesini seçti (2026-12-27; VoxCPM2,
+  Apache-2.0, kaynak `sesler/hadis/ses-kaynak.mp3`). Akış: `hadis_seslendir.py` (ses) → `hadis_ses.py` (kelime zamanı) →
+  `hadis_hikaye.py` (video). Sesli örnek (48,5 sn) gönderildi, yayın onayı bekleniyor. Yalnızca hadis serisinde; tilavete dokunulmaz.
+  Klip **34260**'ın alt köşesinde
   uzakta iki kişi var → yeni ayetlere verme (4 yayınlanmış ayette kullanılmıştı).
 - [ ] Sonra: Günün Hadisi serisi

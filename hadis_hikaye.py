@@ -2,7 +2,8 @@
 
 Hadis metni, tercüme, derece ve kaynak yalnızca HadeethEnc API'sinden gelir ve değiştirilmez; burada yazılı olanlar
 yalnızca kanca ve kapanış cümlesidir (kullanıcı onayından geçer). Sahih olmayan hadis reddedilir (hadis.hadis_getir).
-Ses: telifsiz doğa sesi. Yazı kareleri playwright ile çizilir (hadis_kareler.js).
+Ses: Türkçe erkek seslendirme (sesler/hadis/<ad>/, hazırlayan: hadis_ses.py) + altında kısık telifsiz doğa sesi;
+kelimeler okundukları anda ekrana gelir. Yazı kareleri playwright ile çizilir (hadis_kareler.js).
 
 Kullanım:  python hadis_hikaye.py ogle-sunneti   → out/hadis-ogle-sunneti.mp4 + .json
 """
@@ -45,19 +46,30 @@ def bol(metin):
     return ravi, soz
 
 
-def sahneler_kur(h):
-    """Sahne listesi (sn cinsinden bas/son) ve her sahnenin arka plan klibi."""
-    sahneler, t = [], 0.0
+SES_BAS = 0.45      # seslendirme sahne başından bu kadar sonra girer (sn)
 
-    def ekle(sure, klip, ogeler, kal=False):
+
+def sahneler_kur(ad, h):
+    """Sahne listesi (sn cinsinden bas/son), her sahnenin klibi ve seslendirmesi."""
+    sahneler, t = [], 0.0
+    klasor = KOK / "sesler" / "hadis" / ad
+    zamanlar = json.loads((klasor / "zaman.json").read_text(encoding="utf-8"))
+
+    def ekle(sure, klip, ogeler, ses, ses_bas=SES_BAS, kal=False):
         nonlocal t
-        sahneler.append({"bas": round(t, 3), "son": round(t + sure, 3), "klip": klip, "ogeler": ogeler, "kal": kal})
+        sahneler.append({"bas": round(t, 3), "son": round(t + sure, 3), "klip": klip, "ogeler": ogeler, "kal": kal,
+                         "ses": str(klasor / f"{ses}.mp3"), "ses_an": round(t + ses_bas, 3)})
         t += sure
 
+    def kelime_an(ses, metin, ses_bas=SES_BAS):
+        """Metnin her kelimesinin sahne içindeki anı; metin, seslendirilen metnin son bölümüdür."""
+        n, an = len(metin.split()), zamanlar[ses]["kelimeler"]
+        return [round(ses_bas + x, 3) for x in an[len(an) - n:]]
+
     # İlk kare boş kalmasın (Shorts'ta ilk saniye belirleyici): kanca hemen görünür.
-    ekle(3.4, h["kanca_klip"], [
+    ekle(max(3.0, zamanlar["kanca"]["sure"] + 0.6), h["kanca_klip"], [
         {"tur": "kanca", "metin": h["kanca"], "vurgu": h["kanca_vurgu"], "kelime": True, "bas": -0.35, "adim": 0.13},
-        {"tur": "cizgi", "bas": 0.5}])
+        {"tur": "cizgi", "bas": 0.5}], "kanca", ses_bas=0.1)
     veriler = []
     for x in h["hadisler"]:
         d = hadis.hadis_getir(x["id"])
@@ -65,32 +77,34 @@ def sahneler_kur(h):
         ravi, soz = bol(d["hadeeth"])
         if x["vurgu"] not in soz:
             raise SystemExit(f"Vurgu metinde yok: {x['vurgu']}")
-        ogeler, b = [{"tur": "ravi", "metin": ravi, "bas": 0.2}], 0.9 + len(ravi.split()) / 7
+        ses = str(x["id"])
+        an = kelime_an(ses, soz)
+        ogeler = [{"tur": "ravi", "metin": ravi, "bas": 0.2}]
         if x.get("arapca"):
             ogeler.append({"tur": "arapca", "metin": hadis.bol(d["hadeeth_ar"])[1], "bas": 0.7})
         ogeler += [
-            {"tur": "cizgi", "bas": b - 0.4},
-            {"tur": "metin", "metin": soz, "vurgu": x["vurgu"], "kelime": True, "bas": b, "adim": 0.27}]
-        son = b + len(soz.split()) * 0.27
-        ogeler.append({"tur": "kaynak", "metin": f"{d['grade']} · {d['attribution']}",
-                       "alt": f"Kaynak: HadeethEnc.com · #{x['id']}", "bas": son})
-        ekle(son + 2.8, x["klip"], ogeler)
-    ekle(4.0, h["kapanis_klip"], [
-        {"tur": "kanca", "metin": h["kapanis"], "vurgu": h["kapanis_vurgu"], "kelime": True, "bas": 0.2, "adim": 0.16},
+            {"tur": "cizgi", "bas": max(0.4, an[0] - 0.8)},
+            {"tur": "metin", "metin": soz, "vurgu": x["vurgu"], "kelime": True, "zaman": an},
+            {"tur": "kaynak", "metin": f"{d['grade']} · {d['attribution']}",
+             "alt": f"Kaynak: HadeethEnc.com · #{x['id']}", "bas": an[-1] + 0.2}]
+        ekle(SES_BAS + zamanlar[ses]["sure"] + 1.1, x["klip"], ogeler, ses)
+    ekle(SES_BAS + zamanlar["kapanis"]["sure"] + 1.5, h["kapanis_klip"], [
+        {"tur": "kanca", "metin": h["kapanis"], "vurgu": h["kapanis_vurgu"], "kelime": True,
+         "zaman": kelime_an("kapanis", h["kapanis"])},
         {"tur": "cizgi", "bas": 1.0},
-        {"tur": "kanal", "metin": KANAL, "bas": 1.3}], kal=True)
+        {"tur": "kanal", "metin": KANAL, "bas": 1.3}], "kapanis", kal=True)
     return sahneler, veriler, t
 
 
 def video_uret(ad):
     h = HIKAYELER[ad]
-    sahneler, veriler, toplam = sahneler_kur(h)
+    sahneler, veriler, toplam = sahneler_kur(ad, h)
     kare = round(toplam * FPS)
     is_klasoru = CACHE / "is" / f"hikaye-{ad}"
     CIKTI.mkdir(exist_ok=True)
 
     sayfa, kareler = is_klasoru / "sayfa.html", is_klasoru / "kare"
-    yazi = [{k: v for k, v in s.items() if k != "klip"} for s in sahneler]
+    yazi = [{k: v for k, v in s.items() if k not in ("klip", "ses", "ses_an")} for s in sahneler]
     html = ((KOK / "templates" / "hadis-hikaye.html").read_text(encoding="utf-8")
             .replace("/*DATA*/", json.dumps({"altin": ALTIN, "sahneler": yazi}, ensure_ascii=False))
             .replace("/*FONTS*/", (KOK / "fonts").as_uri() + "/"))
@@ -118,8 +132,15 @@ def video_uret(ad):
     n = len(sahneler)
     girdiler += ["-framerate", str(FPS), "-i", str(is_klasoru / "kare" / "%05d.png"),
                  "-stream_loop", "-1", "-i", str(hadis.SES)]
+    for i, s in enumerate(sahneler):
+        girdiler += ["-i", s["ses"]]
+        ms = round(s["ses_an"] * 1000)
+        f.append(f"[{n + 2 + i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[s{i}]")
     f.append(f"[{onceki}][{n}:v]overlay=eof_action=repeat,format=yuv420p[v]")
-    f.append(f"[{n + 1}:a]volume=2.0,afade=t=in:st=0:d=1.0,afade=t=out:st={toplam - 1.5:.3f}:d=1.5[a]")
+    f.append(f"[{n + 1}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.45,"
+             f"afade=t=in:st=0:d=1.0,afade=t=out:st={toplam - 1.5:.3f}:d=1.5[doga]")
+    f.append("[doga]" + "".join(f"[s{i}]" for i in range(n))
+             + f"amix=inputs={n + 1}:duration=first:normalize=0,alimiter=limit=0.85:level=0[a]")
 
     mp4 = CIKTI / f"hadis-{ad}.mp4"
     subprocess.run([
@@ -130,7 +151,8 @@ def video_uret(ad):
     satirlar = []
     for d in veriler:
         satirlar += [d["hadeeth"], f"📚 {d['grade']} · {d['attribution']}", f"🔗 {hadis.SAYFA.format(d['id'])}", ""]
-    bilgi = {"baslik": h["baslik"], "aciklama": "\n".join(satirlar + ["#shorts #hadis #sünnet #namaz #islam"]),
+    bilgi = {"baslik": h["baslik"], "aciklama": "\n".join(satirlar + ["🎙️ Seslendirme yapay zekâ ile üretilmiştir.", "",
+                                                            "#shorts #hadis #sünnet #namaz #islam"]),
              "etiketler": ["hadis", "günün hadisi", "sahih hadis", "sünnet namazlar", "namaz", "islam", "shorts"],
              "sure_sn": round(toplam, 2)}
     (CIKTI / f"hadis-{ad}.json").write_text(json.dumps(bilgi, ensure_ascii=False, indent=2), encoding="utf-8")
