@@ -56,7 +56,7 @@
           if (i >= 0 && konum >= i - 1 && konum < i + o.vurgu.length) k.classList.add('vurgu');
           konum += w.length;
           d.appendChild(k); d.appendChild(document.createTextNode(' '));
-          parcalar.push({ s, el: k, bas: o.bas + n * o.adim, sure: .5, kay: 22 });
+          parcalar.push({ s, el: k, bas: o.zaman ? o.zaman[n] - .12 : o.bas + n * o.adim, sure: .5, kay: 22 });
         });
       } else {
         d.textContent = o.metin;

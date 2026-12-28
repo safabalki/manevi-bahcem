@@ -1530,14 +1530,24 @@
     "arkaplan": 311442
   },
   {
-    "id": "lokman-27",
-    "sure": 31,
-    "bas": 27,
-    "son": 27,
-    "baslik": "Ağaçlar kalem, deniz mürekkep olsa",
-    "kanca": "Allah'ın kelimeleri tükenmez",
+    "id": "rahman-13",
+    "sure": 55,
+    "bas": 13,
+    "son": 13,
+    "baslik": "Rabbinizin hangi nimetlerini yalanlarsınız?",
+    "kanca": "Rahmân'ın tekrar eden sorusu",
+    "tema": "şükür",
+    "arkaplan": 158229
+  },
+  {
+    "id": "yasin-38-40",
+    "sure": 36,
+    "bas": 38,
+    "son": 40,
+    "baslik": "Güneş kendi yolunda akıp gidiyor",
+    "kanca": "Gökteki düzene bak",
     "tema": "tefekkür",
-    "arkaplan": 148495
+    "arkaplan": 148593
   },
   {
     "id": "sura-19",
@@ -1550,6 +1560,26 @@
     "arkaplan": 22555
   },
   {
+    "id": "saff-1-3",
+    "sure": 61,
+    "bas": 1,
+    "son": 3,
+    "baslik": "Yapmayacağınız şeyi niçin söylüyorsunuz?",
+    "kanca": "Sözle amel bir olsun",
+    "tema": "ahlak",
+    "arkaplan": 146586
+  },
+  {
+    "id": "lokman-27",
+    "sure": 31,
+    "bas": 27,
+    "son": 27,
+    "baslik": "Ağaçlar kalem, deniz mürekkep olsa",
+    "kanca": "Allah'ın kelimeleri tükenmez",
+    "tema": "tefekkür",
+    "arkaplan": 148495
+  },
+  {
     "id": "secde-1-3",
     "sure": 32,
     "bas": 1,
@@ -1558,16 +1588,6 @@
     "kanca": "Secde Suresi'nin başı",
     "tema": "iman",
     "arkaplan": 95188
-  },
-  {
-    "id": "yasin-38-40",
-    "sure": 36,
-    "bas": 38,
-    "son": 40,
-    "baslik": "Güneş kendi yolunda akıp gidiyor",
-    "kanca": "Gökteki düzene bak",
-    "tema": "tefekkür",
-    "arkaplan": 148593
   },
   {
     "id": "gafir-65",
@@ -1600,16 +1620,6 @@
     "arkaplan": 74888
   },
   {
-    "id": "saff-1-3",
-    "sure": 61,
-    "bas": 1,
-    "son": 3,
-    "baslik": "Yapmayacağınız şeyi niçin söylüyorsunuz?",
-    "kanca": "Sözle amel bir olsun",
-    "tema": "ahlak",
-    "arkaplan": 146586
-  },
-  {
     "id": "fatir-1",
     "sure": 35,
     "bas": 1,
@@ -1628,16 +1638,6 @@
     "kanca": "Rabbimin sözleri tükenmez",
     "tema": "tefekkür",
     "arkaplan": 321986
-  },
-  {
-    "id": "rahman-13",
-    "sure": 55,
-    "bas": 13,
-    "son": 13,
-    "baslik": "Rabbinizin hangi nimetlerini yalanlarsınız?",
-    "kanca": "Rahmân'ın tekrar eden sorusu",
-    "tema": "şükür",
-    "arkaplan": 158229
   },
   {
     "id": "ankebut-1-3",

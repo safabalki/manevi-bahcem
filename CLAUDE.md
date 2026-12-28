@@ -239,7 +239,22 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   alındı (`shorts.py` + `templates/kanca.html`; Tevbe 1 ve Fatiha 1 hariç; Bakara 115 ve öncesi besmelesiz). Kullanıcı insanları sünnet namazlara teşvik eden hadis videosu istedi → `hadis_hikaye.py`
   (sahneli, kelime kelime açılan yeni görünüm; `templates/hadis-hikaye.html`, `hadis_kareler.js` playwright ister), örnek
   `ogle-sunneti` (HadeethEnc 11249 + 11251, ikisi de sahih). Yayına bağlı değil, onay bekliyor. Bu seride
-  ücretsiz **erkek seslendirme** isteniyor (yapay zekâ gibi durmasın): VoxCPM2 (3 ses) + Piper Cem örnekleri gönderildi, seçim
-  bekleniyor; video ses seçilince yapılacak. Klip **34260**'ın alt köşesinde
+  ücretsiz **erkek seslendirme** isteniyor (yapay zekâ gibi durmasın): kullanıcı **2-samimi** sesini seçti (2026-12-27; VoxCPM2,
+  Apache-2.0, kaynak `sesler/hadis/ses-kaynak.mp3`). Akış: `hadis_seslendir.py` (ses) → `hadis_ses.py` (kelime zamanı) →
+  `hadis_hikaye.py` (video). Sesli örnek (48,5 sn) gönderildi; kullanıcı daha doğal
+  ses istedi → A/B/C (Trendyol-TTS, VoxCPM2 üstüne Türkçe LoRA; MIT etiketli ama 'araştırma amaçlı') ve D (Chatterbox, MIT) örnekleri
+  gönderildi, kendi sesi de önerildi; seçim bekleniyor. Yalnızca hadis serisinde; tilavete dokunulmaz.
+  Klip **34260**'ın alt köşesinde
   uzakta iki kişi var → yeni ayetlere verme (4 yayınlanmış ayette kullanılmıştı).
+- **2026-12-28 haftalık analiz** (rapor/2026-12-27.md): YouTube 380 → **420 abone** (+40), kanal 79.659 → **87.918** izlenme
+  (+8,3 bin; 22-26 Aralık'ta kuyruk boş kaldığı için önceki haftalardan az), 148 video, medyan 634 (önceki 572). Instagram
+  186 → **196 takipçi**, Hz. Eyyub'un duası 1.276 beğeni; Facebook 2.471 → **2.647**. Güçlü yeniler: Furkan 58 1.047, Mü'min 44
+  1.038, Hicr 97-99 966, Teğâbün 11 ve Rûm 21 937, Bakara 284 908; yani zayıf sanılıp sona bırakılan **tevekkül ve aile artık iyi**
+  (eski düşüklük kanalın küçük olduğu günlerden). Necm 1-4 (ilk besmeleli) 556 / yarım gün. En zayıf temalar: koruma, aile (eskiler),
+  tövbe. Dilim: öğle ort. 720, akşam 554, sabah 482. **Anormal düşük:** Şûrâ 11 (7), Âl-i İmrân 18 (21), Fecr 27-30 (34);
+  yeni: Bakara 115 (5 / 17 saat, gece 02:04'te çıktı) ve Hûd 6 (3 / yarım gün) → Studio kontrolü istendi. Facebook/TikTok'ta
+  yeni hata yok; Instagram'da bu hafta yeni hata yok (toplam 16 takılan, hepsi 'still being processed'; dosya veri hızı ölçüldü,
+  takılan/geçen farkı **yok**, sebep bilinmiyor). Geçmiş paylaşımı çalışıyor (9 video, günde 1-2). 22-26 Aralık'taki başarısız
+  Actions çalışmaları yalnızca boş kuyruktandı. Kuyruk: Rahmân 13 ve Yâsîn 38-40 (bilinen sureler) öne alındı, uzun ikisi
+  (Ankebût 1-3, Lokman 1-5) sonda. **Kuyrukta 15 ayet (~5-6 gün)** → gelecek pazartesiden önce bitebilir, yeni seri onayı erken istendi.
 - [ ] Sonra: Günün Hadisi serisi
