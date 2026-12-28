@@ -756,6 +756,18 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7704576617116387336",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "17901832362417468",
+      "link": "https://www.instagram.com/reel/DhdV_-iT0on/",
+      "gecmis": true,
+      "tarih": "2026-12-27"
+    },
+    "facebook": {
+      "id": "2281177909490445",
+      "link": "https://www.facebook.com/reel/2281177909490445",
+      "gecmis": true,
+      "tarih": "2026-12-27"
     }
   },
   {
@@ -789,6 +801,17 @@
     "tiktok": {
       "publish_id": "v_inbox_file~v2.7705120197569710101",
       "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)",
+      "gecmis": true,
+      "deneme": 1
+    },
+    "facebook": {
+      "id": "2507182990026126",
+      "link": "https://www.facebook.com/reel/2507182990026126",
+      "gecmis": true,
+      "tarih": "2026-12-27"
     }
   },
   {
@@ -2859,6 +2882,44 @@
     "facebook": {
       "id": "1559083416285218",
       "link": "https://www.facebook.com/reel/1559083416285218"
+    }
+  },
+  {
+    "id": "necm-1-4",
+    "video": "K58yFkm5v2M",
+    "baslik": "İnmekte olan yıldıza andolsun | Necm 1-4",
+    "gizlilik": "public",
+    "tarih": "2026-12-27T10:44:43+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7723932588653676565",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18140971978638349",
+      "link": "https://www.instagram.com/reel/DhcvlEWhW_x/"
+    },
+    "facebook": {
+      "id": "2610563332690284",
+      "link": "https://www.facebook.com/reel/2610563332690284"
+    }
+  },
+  {
+    "id": "hud-6",
+    "video": "1A2pmYKxoyA",
+    "baslik": "Rızkı Allah'a ait olmayan hiçbir canlı yoktur | Hud 6",
+    "gizlilik": "public",
+    "tarih": "2026-12-27T16:16:22+00:00",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7724018242093418504",
+      "gizlilik": "TASLAK"
+    },
+    "instagram": {
+      "id": "18129801862940227",
+      "link": "https://www.instagram.com/reel/DhdViVdtQR0/"
+    },
+    "facebook": {
+      "id": "2420044542100123",
+      "link": "https://www.facebook.com/reel/2420044542100123"
     }
   }
 ]
