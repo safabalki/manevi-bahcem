@@ -3192,7 +3192,10 @@
       "gizlilik": "TASLAK"
     },
     "instagram": {
-      "hata": "Instagram videoyu 20 dakikada işlemedi (son durum: IN_PROGRESS / In Progress: Media is still being processed.)"
+      "id": "18036466640877635",
+      "link": "https://www.instagram.com/reel/DhqWj7yMa5z/",
+      "gecmis": true,
+      "tarih": "2027-01-01"
     },
     "facebook": {
       "id": "1184411754557502",
