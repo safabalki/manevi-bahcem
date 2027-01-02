@@ -1658,5 +1658,305 @@
     "kanca": "Lokman Suresi'nin başı",
     "tema": "iman",
     "arkaplan": 116167
+  },
+  {
+    "id": "taha-1-5",
+    "sure": 20,
+    "bas": 1,
+    "son": 5,
+    "baslik": "Kur'an'ı sana sıkıntıya düşesin diye indirmedik",
+    "kanca": "Tâhâ Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 52170
+  },
+  {
+    "id": "suara-83-85",
+    "sure": 26,
+    "bas": 83,
+    "son": 85,
+    "baslik": "Rabbim, bana hikmet ver ve beni iyilere kat",
+    "kanca": "Hz. İbrahim'in duası",
+    "tema": "dua",
+    "arkaplan": 204307
+  },
+  {
+    "id": "enam-59",
+    "sure": 6,
+    "bas": 59,
+    "son": 59,
+    "baslik": "Bir yaprak düşmez ki O bilmesin",
+    "kanca": "Gaybın anahtarları kimin katında?",
+    "tema": "tefekkür",
+    "arkaplan": 61837
+  },
+  {
+    "id": "saffat-1-5",
+    "sure": 37,
+    "bas": 1,
+    "son": 5,
+    "baslik": "Sizin ilâhınız birdir",
+    "kanca": "Sâffât Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 382582
+  },
+  {
+    "id": "enbiya-89-90",
+    "sure": 21,
+    "bas": 89,
+    "son": 90,
+    "baslik": "Rabbim, beni tek başıma bırakma",
+    "kanca": "Hz. Zekeriyya'nın duası",
+    "tema": "dua",
+    "arkaplan": 47052
+  },
+  {
+    "id": "fatir-2",
+    "sure": 35,
+    "bas": 2,
+    "son": 2,
+    "baslik": "Allah'ın açtığı rahmeti kimse tutamaz",
+    "kanca": "Kapılar kapandı sanıyorsan",
+    "tema": "umut",
+    "arkaplan": 205422
+  },
+  {
+    "id": "isra-1",
+    "sure": 17,
+    "bas": 1,
+    "son": 1,
+    "baslik": "Bir gece Mescid-i Haram'dan Mescid-i Aksâ'ya",
+    "kanca": "İsrâ gecesini anlatan ayet",
+    "tema": "iman",
+    "arkaplan": 203449
+  },
+  {
+    "id": "yasin-55-58",
+    "sure": 36,
+    "bas": 55,
+    "son": 58,
+    "baslik": "Rahîm olan Rab'den bir selâm",
+    "kanca": "Yâsîn'de cennetliklerin hâli",
+    "tema": "ahiret",
+    "arkaplan": 23881
+  },
+  {
+    "id": "hucurat-12",
+    "sure": 49,
+    "bas": 12,
+    "son": 12,
+    "baslik": "Zannın birçoğundan kaçının",
+    "kanca": "Birinin arkasından konuşmadan önce",
+    "tema": "ahlak",
+    "arkaplan": 350458
+  },
+  {
+    "id": "yusuf-1-2",
+    "sure": 12,
+    "bas": 1,
+    "son": 2,
+    "baslik": "Biz onu anlayasınız diye indirdik",
+    "kanca": "Yûsuf Suresi'nin başı",
+    "tema": "iman",
+    "arkaplan": 111177
+  },
+  {
+    "id": "neml-19",
+    "sure": 27,
+    "bas": 19,
+    "son": 19,
+    "baslik": "Rabbim, nimetine şükretmeyi gönlüme getir",
+    "kanca": "Hz. Süleyman'ın duası",
+    "tema": "şükür",
+    "arkaplan": 41710
+  },
+  {
+    "id": "mulk-13-14",
+    "sure": 67,
+    "bas": 13,
+    "son": 14,
+    "baslik": "Hiç yaratan bilmez mi?",
+    "kanca": "İçimizdekini de bilen Rab",
+    "tema": "iman",
+    "arkaplan": 382583
+  },
+  {
+    "id": "zariyat-1-6",
+    "sure": 51,
+    "bas": 1,
+    "son": 6,
+    "baslik": "Size vaad edilen elbette doğrudur",
+    "kanca": "Zâriyât Suresi'nin başı",
+    "tema": "ahiret",
+    "arkaplan": 137879
+  },
+  {
+    "id": "yusuf-86",
+    "sure": 12,
+    "bas": 86,
+    "son": 86,
+    "baslik": "Ben hüznümü ancak Allah'a şikâyet ederim",
+    "kanca": "Hz. Yakub'un sözü",
+    "tema": "sabır",
+    "arkaplan": 26085
+  },
+  {
+    "id": "nahl-90",
+    "sure": 16,
+    "bas": 90,
+    "son": 90,
+    "baslik": "Allah adaleti ve iyilik yapmayı emreder",
+    "kanca": "Cuma hutbesinin sonunda okunan ayet",
+    "tema": "ahlak",
+    "arkaplan": 164285
+  },
+  {
+    "id": "meryem-1-4",
+    "sure": 19,
+    "bas": 1,
+    "son": 4,
+    "baslik": "Sana dua etmekle hiçbir zaman bedbaht olmadım",
+    "kanca": "Meryem Suresi'nin başı",
+    "tema": "dua",
+    "arkaplan": 328740
+  },
+  {
+    "id": "fussilet-30",
+    "sure": 41,
+    "bas": 30,
+    "son": 30,
+    "baslik": "Korkmayın, üzülmeyin, cennetle sevinin",
+    "kanca": "\"Rabbimiz Allah'tır\" deyip doğru kalanlara",
+    "tema": "umut",
+    "arkaplan": 88560
+  },
+  {
+    "id": "kasas-16",
+    "sure": 28,
+    "bas": 16,
+    "son": 16,
+    "baslik": "Rabbim! Kendimi ziyana uğrattım, beni bağışla",
+    "kanca": "Hz. Musa'nın duası",
+    "tema": "tövbe",
+    "arkaplan": 228847
+  },
+  {
+    "id": "zumer-9",
+    "sure": 39,
+    "bas": 9,
+    "son": 9,
+    "baslik": "Hiç bilenlerle bilmeyenler bir olur mu?",
+    "kanca": "Gece kalkıp secde edenler için",
+    "tema": "ibadet",
+    "arkaplan": 40704
+  },
+  {
+    "id": "hicr-9",
+    "sure": 15,
+    "bas": 9,
+    "son": 9,
+    "baslik": "Kur'an'ı biz indirdik, yine biz koruyacağız",
+    "kanca": "Kur'an'ı kim koruyor?",
+    "tema": "iman",
+    "arkaplan": 190332
+  },
+  {
+    "id": "bakara-127-128",
+    "sure": 2,
+    "bas": 127,
+    "son": 128,
+    "baslik": "Rabbimiz, bizden kabul buyur",
+    "kanca": "Kâbe'nin temelleri yükselirken edilen dua",
+    "tema": "dua",
+    "arkaplan": 73976
+  },
+  {
+    "id": "yunus-107",
+    "sure": 10,
+    "bas": 107,
+    "son": 107,
+    "baslik": "O'nun hayrını engelleyebilecek kimse yoktur",
+    "kanca": "Başına bir sıkıntı geldiyse",
+    "tema": "tevekkül",
+    "arkaplan": 284577
+  },
+  {
+    "id": "araf-205",
+    "sure": 7,
+    "bas": 205,
+    "son": 205,
+    "baslik": "Rabbini içinden, yalvararak an",
+    "kanca": "Sabah akşam demeden",
+    "tema": "zikir",
+    "arkaplan": 273961
+  },
+  {
+    "id": "suara-87-89",
+    "sure": 26,
+    "bas": 87,
+    "son": 89,
+    "baslik": "Allah'a temiz bir kalple gelenler",
+    "kanca": "Malın ve evladın fayda vermediği gün",
+    "tema": "ahiret",
+    "arkaplan": 240320
+  },
+  {
+    "id": "enfal-2",
+    "sure": 8,
+    "bas": 2,
+    "son": 2,
+    "baslik": "Allah anıldığı zaman yürekleri ürperir",
+    "kanca": "Gerçek müminler kimlerdir?",
+    "tema": "iman",
+    "arkaplan": 95188
+  },
+  {
+    "id": "nuh-28",
+    "sure": 71,
+    "bas": 28,
+    "son": 28,
+    "baslik": "Rabbim! Bana, babama, anama mağfiret buyur",
+    "kanca": "Hz. Nuh'un duası",
+    "tema": "aile",
+    "arkaplan": 348656
+  },
+  {
+    "id": "hasr-18",
+    "sure": 59,
+    "bas": 18,
+    "son": 18,
+    "baslik": "Kişi, yarın için ne gönderdiğine baksın",
+    "kanca": "Yarın için ne hazırladın?",
+    "tema": "tefekkür",
+    "arkaplan": 136185
+  },
+  {
+    "id": "muminun-97-98",
+    "sure": 23,
+    "bas": 97,
+    "son": 98,
+    "baslik": "Şeytanların kışkırtmalarından sana sığınırım",
+    "kanca": "Kur'an'ın öğrettiği bir sığınma duası",
+    "tema": "koruma",
+    "arkaplan": 148593
+  },
+  {
+    "id": "talak-7",
+    "sure": 65,
+    "bas": 7,
+    "son": 7,
+    "baslik": "Allah bir güçlükten sonra bir kolaylık yaratacaktır",
+    "kanca": "Geçim sıkıntısı çekiyorsan",
+    "tema": "umut",
+    "arkaplan": 7127
+  },
+  {
+    "id": "enbiya-107",
+    "sure": 21,
+    "bas": 107,
+    "son": 107,
+    "baslik": "Seni ancak âlemlere rahmet olarak gönderdik",
+    "kanca": "Peygamberimize hitap eden ayet",
+    "tema": "iman",
+    "arkaplan": 25780
   }
 ]

@@ -257,4 +257,8 @@ yüklenenleri Studio'dan herkese açık yapabildi → Actions artık `public` y�
   takılan/geçen farkı **yok**, sebep bilinmiyor). Geçmiş paylaşımı çalışıyor (9 video, günde 1-2). 22-26 Aralık'taki başarısız
   Actions çalışmaları yalnızca boş kuyruktandı. Kuyruk: Rahmân 13 ve Yâsîn 38-40 (bilinen sureler) öne alındı, uzun ikisi
   (Ankebût 1-3, Lokman 1-5) sonda. **Kuyrukta 15 ayet (~5-6 gün)** → gelecek pazartesiden önce bitebilir, yeni seri onayı erken istendi.
+- **2027-01-02:** Kuyruk 1 Ocak akşamı bitmişti. Kullanıcı **30 yeni adayın hepsini onayladı** (sure başları, peygamber duaları,
+  Esmâ/tefekkür; ~10 gün, hepsi 58 sn altında) → kuyrukta. İsrâ 1, Miraç Kandili'ne (4 Ocak Pazartesi) denk gelsin diye 7. sırada.
+  Elenen: Yûsuf 101 (tr.yazir'de meale tefsir metni karışmış), Duhân 1-6 (mealde tekrar eden satır), Sebe 1-2 (mealde yazım
+  hatası), Hicr 49-50 (meal yarım), Enfâl 2-4 (59 sn).
 - [ ] Sonra: Günün Hadisi serisi
